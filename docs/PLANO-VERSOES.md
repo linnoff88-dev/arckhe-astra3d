@@ -1,91 +1,91 @@
-# Astra3D — plano de todas as versões
+# Astra3D â€” plano de todas as versÃµes
 
-Decisão de produto, 13/09/2026. A sequência abaixo é um plano de evolução, não uma previsão de prazo. V1 e V2.0 estão implementadas; V2.1–V2.2 e V3–V6 dependem dos critérios e integrações indicados. O produto é uma biblioteca própria, inspirada nas famílias de experiências do material fornecido, sem redistribuir o prompt pack.
+DecisÃ£o de produto, 13/09/2026. A sequÃªncia abaixo Ã© um plano de evoluÃ§Ã£o, nÃ£o uma previsÃ£o de prazo. V1 e V2.0 estÃ£o implementadas; V2.1â€“V2.2 e V3â€“V6 dependem dos critÃ©rios e integraÃ§Ãµes indicados. O produto Ã© uma biblioteca prÃ³pria, inspirada nas famÃ­lias de experiÃªncias do material fornecido, sem redistribuir o prompt pack.
 
-## Visão e fluxo
+## VisÃ£o e fluxo
 
-Escolher um modelo → personalizar → visualizar → exportar/publicar. A interface visual opera primeiro; o chat será um segundo modo de editar a MESMA configuração validada. A pessoa mantém o controle, vê mudanças antes de aplicá-las e pode desfazer.
+Escolher um modelo â†’ personalizar â†’ visualizar â†’ exportar/publicar. A interface visual opera primeiro; o chat serÃ¡ um segundo modo de editar a MESMA configuraÃ§Ã£o validada. A pessoa mantÃ©m o controle, vÃª mudanÃ§as antes de aplicÃ¡-las e pode desfazer.
 
-## V1 — Estúdio local (implementação inicial)
+## V1 â€” EstÃºdio local (implementaÃ§Ã£o inicial)
 
-**Pessoa atendida:** profissional, agência ou autor que precisa colocar seu conteúdo num site apresentável.
+**Pessoa atendida:** profissional, agÃªncia ou autor que precisa colocar seu conteÃºdo num site apresentÃ¡vel.
 
-**Entregas:** galeria com três modelos, editor à esquerda e prévia à direita, desktop/celular, cores e fontes em combinações testadas, intensidade de movimento, imagem enviada pelo usuário, seções opcionais, até seis projetos/artigos, salvamento local, histórico de sessão, importar/exportar JSON, exportar um único HTML com cenas e fontes incluídas, guia e publicação do próprio editor no GitHub Pages.
+**Entregas:** galeria com trÃªs modelos, editor Ã  esquerda e prÃ©via Ã  direita, desktop/celular, cores e fontes em combinaÃ§Ãµes testadas, intensidade de movimento, imagem enviada pelo usuÃ¡rio, seÃ§Ãµes opcionais, atÃ© seis projetos/artigos, salvamento local, histÃ³rico de sessÃ£o, importar/exportar JSON, exportar um Ãºnico HTML com cenas e fontes incluÃ­das, guia e publicaÃ§Ã£o do prÃ³prio editor no GitHub Pages.
 
-**Modelos:** Órbita (portfólio com portal geométrico), Forma (agência com fita escultórica), Caderno (publicação com livro tridimensional). Os conteúdos de demonstração são identificados como exemplos. A V1 não reproduz o astronauta articulado nem oferece tour arquitetônico.
+**Modelos:** Ã“rbita (portfÃ³lio com portal geomÃ©trico), Forma (agÃªncia com fita escultÃ³rica), Caderno (publicaÃ§Ã£o com livro tridimensional). Os conteÃºdos de demonstraÃ§Ã£o sÃ£o identificados como exemplos. A V1 nÃ£o reproduz o astronauta articulado nem oferece tour arquitetÃ´nico.
 
-**Arquitetura:** React/Vite para o editor; Three.js para cenas locais originais; runtime compartilhado entre prévia e HTML exportado; configuração estrita com versão de schema, sem execução de código de usuário. Armazenamento local pode falhar ou ser apagado: exportação JSON é o backup portátil.
+**Arquitetura:** React/Vite para o editor; Three.js para cenas locais originais; runtime compartilhado entre prÃ©via e HTML exportado; configuraÃ§Ã£o estrita com versÃ£o de schema, sem execuÃ§Ã£o de cÃ³digo de usuÃ¡rio. Armazenamento local pode falhar ou ser apagado: exportaÃ§Ã£o JSON Ã© o backup portÃ¡til.
 
-**Critérios de aceite:** personalizar, recarregar e recuperar rascunho; desfazer/refazer; rejeitar JSON inválido e URLs executáveis; rolagem reversível; texto disponível sem WebGL; preferência de movimento reduzido; exportar e abrir HTML offline; navegação, busca e leitura do modelo editorial funcionando; testes em desktop e celular. Publicar app/guia e registrar nos catálogos INEMA.
+**CritÃ©rios de aceite:** personalizar, recarregar e recuperar rascunho; desfazer/refazer; rejeitar JSON invÃ¡lido e URLs executÃ¡veis; rolagem reversÃ­vel; texto disponÃ­vel sem WebGL; preferÃªncia de movimento reduzido; exportar e abrir HTML offline; navegaÃ§Ã£o, busca e leitura do modelo editorial funcionando; testes em desktop e celular. Publicar app/guia e registrar nos catÃ¡logos ARCKHÉ.
 
-**Fora desta versão:** chat/LLM, geração de assets, conta, sincronização, checkout real, CMS, hospedagem dos sites de cada visitante e promessas de conversão comercial.
+**Fora desta versÃ£o:** chat/LLM, geraÃ§Ã£o de assets, conta, sincronizaÃ§Ã£o, checkout real, CMS, hospedagem dos sites de cada visitante e promessas de conversÃ£o comercial.
 
-## V2 — Biblioteca e projetos
+## V2 â€” Biblioteca e projetos
 
-**V2.0 implementada:** demonstrações em páginas próprias, biblioteca de projetos, criação/renomeação/duplicação, arquivo/restauração, busca e filtros, backup JSON completo, até cinco versões salvas, migração preservando rascunhos V1 e detecção de conflitos entre abas. Armazenamento em IndexedDB; nada é enviado a um servidor.
+**V2.0 implementada:** demonstraÃ§Ãµes em pÃ¡ginas prÃ³prias, biblioteca de projetos, criaÃ§Ã£o/renomeaÃ§Ã£o/duplicaÃ§Ã£o, arquivo/restauraÃ§Ã£o, busca e filtros, backup JSON completo, atÃ© cinco versÃµes salvas, migraÃ§Ã£o preservando rascunhos V1 e detecÃ§Ã£o de conflitos entre abas. Armazenamento em IndexedDB; nada Ã© enviado a um servidor.
 
-**V2.1 planejada:** novos blocos e ordenação acessível de seções.
+**V2.1 planejada:** novos blocos e ordenaÃ§Ã£o acessÃ­vel de seÃ§Ãµes.
 
-**V2.2 planejada:** biblioteca de imagens, exportação ZIP, artigos multipágina e metadados de publicação.
+**V2.2 planejada:** biblioteca de imagens, exportaÃ§Ã£o ZIP, artigos multipÃ¡gina e metadados de publicaÃ§Ã£o.
 
-**Plano detalhado e critérios de aceite:** [PLANO-V2.md](PLANO-V2.md).
+**Plano detalhado e critÃ©rios de aceite:** [PLANO-V2.md](PLANO-V2.md).
 
-## V3 — Chat de personalização
+## V3 â€” Chat de personalizaÃ§Ã£o
 
-**Objetivo:** permitir pedidos como “troque a chamada e use o tema azul”, mantendo a previsibilidade do editor.
+**Objetivo:** permitir pedidos como â€œtroque a chamada e use o tema azulâ€, mantendo a previsibilidade do editor.
 
-**Entregas:** conversa recolhível; explicação do que pode alterar; proposta de alterações com antes/depois; aplicar/rejeitar; desfazer; pedidos ambíguos recebem esclarecimento; interface e chat mostram o mesmo estado.
+**Entregas:** conversa recolhÃ­vel; explicaÃ§Ã£o do que pode alterar; proposta de alteraÃ§Ãµes com antes/depois; aplicar/rejeitar; desfazer; pedidos ambÃ­guos recebem esclarecimento; interface e chat mostram o mesmo estado.
 
-**Arquitetura:** backend autenticado recebe contexto mínimo e retorna operações tipadas sobre a configuração. Validar estrutura, limites, URLs, versão de base e capacidades do template no servidor e no cliente. Proibir HTML/JS arbitrário. Chave do provedor fica somente no servidor. Política de dados, cota por usuário, limite de custo por pedido, cancelamento, timeout e logs sem conteúdo sensível por padrão.
+**Arquitetura:** backend autenticado recebe contexto mÃ­nimo e retorna operaÃ§Ãµes tipadas sobre a configuraÃ§Ã£o. Validar estrutura, limites, URLs, versÃ£o de base e capacidades do template no servidor e no cliente. Proibir HTML/JS arbitrÃ¡rio. Chave do provedor fica somente no servidor. PolÃ­tica de dados, cota por usuÃ¡rio, limite de custo por pedido, cancelamento, timeout e logs sem conteÃºdo sensÃ­vel por padrÃ£o.
 
-**Aceite:** conjunto de pedidos com mudanças esperadas, comandos fora de escopo, prompt injection em conteúdo, resposta truncada, indisponibilidade e concorrência. Nenhuma mudança é aplicada sem revisão. Falha de IA preserva o trabalho e o editor segue disponível. Custos reais medidos antes de estabelecer preço ou gratuidade.
+**Aceite:** conjunto de pedidos com mudanÃ§as esperadas, comandos fora de escopo, prompt injection em conteÃºdo, resposta truncada, indisponibilidade e concorrÃªncia. Nenhuma mudanÃ§a Ã© aplicada sem revisÃ£o. Falha de IA preserva o trabalho e o editor segue disponÃ­vel. Custos reais medidos antes de estabelecer preÃ§o ou gratuidade.
 
-**Dependências:** definir provedor, credencial segura, backend e política de acesso. GitHub Pages sozinho não hospeda esse backend. Não colocar chaves em JavaScript público ou no JSON exportado.
+**DependÃªncias:** definir provedor, credencial segura, backend e polÃ­tica de acesso. GitHub Pages sozinho nÃ£o hospeda esse backend. NÃ£o colocar chaves em JavaScript pÃºblico ou no JSON exportado.
 
-## V4 — Produto e jornada de esculturas
+## V4 â€” Produto e jornada de esculturas
 
-**Objetivo:** acrescentar duas famílias que exigem assets e percursos mais específicos.
+**Objetivo:** acrescentar duas famÃ­lias que exigem assets e percursos mais especÃ­ficos.
 
-**Produto:** modelo GLB consistente, órbita, peças com pivôs nomeados, sequência de desmontagem/remontagem, variações reais de cor, ficha técnica e galeria. Carrinho inicialmente demonstrativo, claramente marcado. Pagamento real exige integração própria e testes de pedido.
+**Produto:** modelo GLB consistente, Ã³rbita, peÃ§as com pivÃ´s nomeados, sequÃªncia de desmontagem/remontagem, variaÃ§Ãµes reais de cor, ficha tÃ©cnica e galeria. Carrinho inicialmente demonstrativo, claramente marcado. Pagamento real exige integraÃ§Ã£o prÃ³pria e testes de pedido.
 
-**Esculturas:** quatro capítulos num mesmo ambiente, câmera com caminho validado, pausas legíveis, títulos HTML, navegação direta e convite final. Assets próprios ou licenciados; reflexos simplificados conforme dispositivo.
+**Esculturas:** quatro capÃ­tulos num mesmo ambiente, cÃ¢mera com caminho validado, pausas legÃ­veis, tÃ­tulos HTML, navegaÃ§Ã£o direta e convite final. Assets prÃ³prios ou licenciados; reflexos simplificados conforme dispositivo.
 
-**Implementação:** contratos de assets (escala, pivôs, textura, orçamento de memória), carregamento progressivo, inventário de licenças, níveis de detalhe e imagens alternativas. Suporte a sequências de imagens para câmera fixa, identificado como outra técnica.
+**ImplementaÃ§Ã£o:** contratos de assets (escala, pivÃ´s, textura, orÃ§amento de memÃ³ria), carregamento progressivo, inventÃ¡rio de licenÃ§as, nÃ­veis de detalhe e imagens alternativas. Suporte a sequÃªncias de imagens para cÃ¢mera fixa, identificado como outra tÃ©cnica.
 
-**Aceite:** peças retornam à posição inicial; sem atravessar geometria; rolagem inversa coerente; próximo capítulo compreensível; comportamento aceitável em aparelhos de referência documentados; botões e variantes testados.
+**Aceite:** peÃ§as retornam Ã  posiÃ§Ã£o inicial; sem atravessar geometria; rolagem inversa coerente; prÃ³ximo capÃ­tulo compreensÃ­vel; comportamento aceitÃ¡vel em aparelhos de referÃªncia documentados; botÃµes e variantes testados.
 
-**Dependências:** pipeline de produção e revisão humana de assets; não depender de novas gerações para cada visitante.
+**DependÃªncias:** pipeline de produÃ§Ã£o e revisÃ£o humana de assets; nÃ£o depender de novas geraÃ§Ãµes para cada visitante.
 
-## V5 — Narrativas e arquitetura
+## V5 â€” Narrativas e arquitetura
 
-**História interativa:** capítulos, bifurcação, persistência da escolha, reinício, dois finais verificáveis, áudio somente mediante ação explícita e versão textual completa.
+**HistÃ³ria interativa:** capÃ­tulos, bifurcaÃ§Ã£o, persistÃªncia da escolha, reinÃ­cio, dois finais verificÃ¡veis, Ã¡udio somente mediante aÃ§Ã£o explÃ­cita e versÃ£o textual completa.
 
-**Arquitetura:** exterior/interior consistentes, tour guiado, órbita manual, retorno ao tour sem salto, separação de pavimentos, materiais e iluminação. Plantas ou modelos fornecidos delimitam o projeto; exemplos fictícios recebem rótulo de conceito.
+**Arquitetura:** exterior/interior consistentes, tour guiado, Ã³rbita manual, retorno ao tour sem salto, separaÃ§Ã£o de pavimentos, materiais e iluminaÃ§Ã£o. Plantas ou modelos fornecidos delimitam o projeto; exemplos fictÃ­cios recebem rÃ³tulo de conceito.
 
-**Aceite:** ambos os finais e retorno aos capítulos funcionam; câmera nunca atravessa paredes; selecionar pavimentos e voltar ao tour mantém coerência; projetos conceituais não aparecem como obras reais.
+**Aceite:** ambos os finais e retorno aos capÃ­tulos funcionam; cÃ¢mera nunca atravessa paredes; selecionar pavimentos e voltar ao tour mantÃ©m coerÃªncia; projetos conceituais nÃ£o aparecem como obras reais.
 
-**Dependências:** V4 e assets especializados. O astronauta articulado/vidro pode entrar como experiência adicional após um protótipo próprio; não é requisito escondido dos modelos básicos.
+**DependÃªncias:** V4 e assets especializados. O astronauta articulado/vidro pode entrar como experiÃªncia adicional apÃ³s um protÃ³tipo prÃ³prio; nÃ£o Ã© requisito escondido dos modelos bÃ¡sicos.
 
-## V6 — Publicação e colaboração
+## V6 â€” PublicaÃ§Ã£o e colaboraÃ§Ã£o
 
-**Objetivo:** publicar sites dos usuários e manter histórico compartilhado.
+**Objetivo:** publicar sites dos usuÃ¡rios e manter histÃ³rico compartilhado.
 
-**Entregas:** contas, espaços de trabalho, permissões, convite a colaboradores, histórico remoto, domínio/subdomínio, rascunho e versão pública separados, prévia de publicação e rollback. Integração opcional com GitHub mediante autorização do usuário.
+**Entregas:** contas, espaÃ§os de trabalho, permissÃµes, convite a colaboradores, histÃ³rico remoto, domÃ­nio/subdomÃ­nio, rascunho e versÃ£o pÃºblica separados, prÃ©via de publicaÃ§Ã£o e rollback. IntegraÃ§Ã£o opcional com GitHub mediante autorizaÃ§Ã£o do usuÃ¡rio.
 
-**Arquitetura:** armazenamento de projetos/arquivos, jobs de build isolados, proveniência de assets, quotas, auditoria, backups e política de retenção. Publicação com operação idempotente e status verificável. Cobrança apenas após definir custos, limites e suporte.
+**Arquitetura:** armazenamento de projetos/arquivos, jobs de build isolados, proveniÃªncia de assets, quotas, auditoria, backups e polÃ­tica de retenÃ§Ã£o. PublicaÃ§Ã£o com operaÃ§Ã£o idempotente e status verificÃ¡vel. CobranÃ§a apenas apÃ³s definir custos, limites e suporte.
 
-**Aceite:** isolamento entre contas; alterações simultâneas resolvidas sem perda silenciosa; restauração de backup e rollback exercitados; falha de build não substitui o site publicado; revogação de acesso funciona.
+**Aceite:** isolamento entre contas; alteraÃ§Ãµes simultÃ¢neas resolvidas sem perda silenciosa; restauraÃ§Ã£o de backup e rollback exercitados; falha de build nÃ£o substitui o site publicado; revogaÃ§Ã£o de acesso funciona.
 
-**Dependências:** definir hospedagem, autenticação, responsabilidades operacionais e orçamento. A publicação desta V1 no portal não significa que o sistema já publica sites dos visitantes.
+**DependÃªncias:** definir hospedagem, autenticaÃ§Ã£o, responsabilidades operacionais e orÃ§amento. A publicaÃ§Ã£o desta V1 no portal nÃ£o significa que o sistema jÃ¡ publica sites dos visitantes.
 
 ## Backlog transversal
 
-- Acessibilidade: teclado, foco, contraste, movimento reduzido e alternativa sem WebGL em toda versão.
-- Segurança: validar entradas e URLs, preservar escape contextual e limites de arquivos; chat nunca executa código recebido.
-- Desempenho: medir em aparelho móvel e conexão limitados; suspender renderização fora de tela/aba oculta; nunca bloquear leitura pelo 3D.
-- Qualidade: teste automatizado de fluxos críticos, revisão visual, manutenção de dependências e documentação de limitações.
-- Distribuição: app público, guia INEMA, repositório e catálogos atualizados apenas com recursos entregues.
+- Acessibilidade: teclado, foco, contraste, movimento reduzido e alternativa sem WebGL em toda versÃ£o.
+- SeguranÃ§a: validar entradas e URLs, preservar escape contextual e limites de arquivos; chat nunca executa cÃ³digo recebido.
+- Desempenho: medir em aparelho mÃ³vel e conexÃ£o limitados; suspender renderizaÃ§Ã£o fora de tela/aba oculta; nunca bloquear leitura pelo 3D.
+- Qualidade: teste automatizado de fluxos crÃ­ticos, revisÃ£o visual, manutenÃ§Ã£o de dependÃªncias e documentaÃ§Ã£o de limitaÃ§Ãµes.
+- DistribuiÃ§Ã£o: app pÃºblico, guia ARCKHÉ, repositÃ³rio e catÃ¡logos atualizados apenas com recursos entregues.
 
 ## Ordem recomendada
 
-V1 → V2.0 (disponível) → uso real → V2.1–V2.2 → V3. V4 e V5 ampliam a biblioteca após estabilizar o contrato de assets. V6 requer decisão operacional separada. Sem estimativas artificiais de minutos ou promessa de preço por site.
+V1 â†’ V2.0 (disponÃ­vel) â†’ uso real â†’ V2.1â€“V2.2 â†’ V3. V4 e V5 ampliam a biblioteca apÃ³s estabilizar o contrato de assets. V6 requer decisÃ£o operacional separada. Sem estimativas artificiais de minutos ou promessa de preÃ§o por site.

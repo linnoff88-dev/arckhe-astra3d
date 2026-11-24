@@ -44,7 +44,7 @@ import {
 const ProjectRoute = lazy(() => import("./ProjectRoute.jsx"));
 const Projects = lazy(() => import("./Projects.jsx"));
 const Scene = lazy(() => import("./Scene.jsx"));
-const REPO = "https://github.com/inematds/astra3d";
+const REPO = "https://github.com/linnoff88-dev/astra3d";
 const GUIDE = "./guia/";
 function routeFromHash() {
   const r = location.hash.slice(1);
@@ -88,12 +88,12 @@ function App() {
           document.getElementById("main")?.focus();
         }}
       >
-        Pular para o conteúdo
+        Pular para o conteÃºdo
       </a>
       {!editor && (
         <header className="app-header">
           <Logo />
-          <nav aria-label="Navegação principal">
+          <nav aria-label="NavegaÃ§Ã£o principal">
             <a
               href="#modelos"
               aria-current={route === "modelos" ? "page" : undefined}
@@ -110,7 +110,7 @@ function App() {
               href="#versoes"
               aria-current={route === "versoes" ? "page" : undefined}
             >
-              Próximas versões
+              PrÃ³ximas versÃµes
             </a>
             <a href={GUIDE}>
               Guia de uso <ArrowUpRight size={13} />
@@ -118,11 +118,11 @@ function App() {
           </nav>
           <a
             className="community-link"
-            href="https://inema.club"
+            href="https://ARCKHÉ AI"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Uma criação INEMA <ArrowUpRight size={14} />
+            Uma criaÃ§Ã£o ARCKHÉ <ArrowUpRight size={14} />
           </a>
         </header>
       )}
@@ -130,7 +130,7 @@ function App() {
         <Suspense
           fallback={
             <main id="main" tabIndex={-1} className="loading-editor">
-              Preparando seu estúdio...
+              Preparando seu estÃºdio...
             </main>
           }
         >
@@ -154,17 +154,17 @@ function App() {
       {!editor && (
         <footer className="app-footer">
           <Logo />
-          <p>Ferramentas para transformar ideias em presença.</p>
+          <p>Ferramentas para transformar ideias em presenÃ§a.</p>
           <div>
             <a
-              href="https://inema.club"
+              href="https://ARCKHÉ AI"
               target="_blank"
               rel="noopener noreferrer"
             >
-              INEMA.CLUB ↗
+              ARCKHÉ AI â†—
             </a>
             <a href={REPO} target="_blank" rel="noopener noreferrer">
-              <Code2 size={16} /> Código aberto
+              <Code2 size={16} /> CÃ³digo aberto
             </a>
           </div>
         </footer>
@@ -174,29 +174,29 @@ function App() {
 }
 function Gallery() {
   const [filter, setFilter] = useState("Todos");
-  const categories = ["Todos", "Portfólio", "Agência", "Publicação"];
+  const categories = ["Todos", "PortfÃ³lio", "AgÃªncia", "PublicaÃ§Ã£o"];
   return (
     <main id="main" tabIndex={-1} className="gallery-main">
       <section className="gallery-intro">
         <div>
           <h1>
-            Seu próximo site.
+            Seu prÃ³ximo site.
             <br />
-            <span>Com outra dimensão.</span>
+            <span>Com outra dimensÃ£o.</span>
           </h1>
           <p>
-            Escolha um ponto de partida, dê o seu toque
-            <br className="desktop-break" /> e leve uma experiência 3D para o
+            Escolha um ponto de partida, dÃª o seu toque
+            <br className="desktop-break" /> e leve uma experiÃªncia 3D para o
             mundo.
           </p>
         </div>
         <div className="intro-note">
           <span className="note-dot" />
-          Seu conteúdo. Seu site.
+          Seu conteÃºdo. Seu site.
           <p>
-            Sem conta. Sem código.
+            Sem conta. Sem cÃ³digo.
             <br />
-            Feito para você experimentar.
+            Feito para vocÃª experimentar.
           </p>
           <a href={GUIDE}>
             Como funciona <ArrowUpRight size={17} />
@@ -216,7 +216,7 @@ function Gallery() {
               </button>
             ))}
           </div>
-          <span className="model-count">3 modelos para começar</span>
+          <span className="model-count">3 modelos para comeÃ§ar</span>
         </div>
         <div className="template-grid">
           {templates
@@ -233,15 +233,15 @@ function Gallery() {
                     {t.id === "portfolio"
                       ? "um novo olhar"
                       : t.id === "agency"
-                        ? "forma / estúdio"
+                        ? "forma / estÃºdio"
                         : "notas de um caderno"}
                   </span>
                   <span className="mini-title">
                     {t.id === "portfolio" ? (
                       <>
-                        Além
+                        AlÃ©m
                         <br />
-                        do óbvio.
+                        do Ã³bvio.
                       </>
                     ) : t.id === "agency" ? (
                       <>
@@ -274,7 +274,7 @@ function Gallery() {
                     </Suspense>
                   </div>
                   <span className="visual-bottom">
-                    {t.kind} · 3D interativo
+                    {t.kind} Â· 3D interativo
                     <span>
                       Explorar <ArrowUpRight size={15} />
                     </span>
@@ -298,9 +298,9 @@ function Gallery() {
                     href={`./demos/${t.id}/`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Ver demonstração ${t.name}`}
+                    aria-label={`Ver demonstraÃ§Ã£o ${t.name}`}
                   >
-                    Ver demonstração <ExternalLink size={14} />
+                    Ver demonstraÃ§Ã£o <ExternalLink size={14} />
                   </a>
                   <a
                     href={`#novo/${t.id}`}
@@ -312,7 +312,7 @@ function Gallery() {
                 <div className="template-tags">
                   <span>{t.kind}</span>
                   <span>Responsivo</span>
-                  <span>Exportável</span>
+                  <span>ExportÃ¡vel</span>
                 </div>
               </article>
             ))}
@@ -329,15 +329,15 @@ function Gallery() {
           <li>
             <span>1</span>
             <div>
-              <strong>Escolha a experiência</strong>
-              <p>Comece com um modelo que combina com você.</p>
+              <strong>Escolha a experiÃªncia</strong>
+              <p>Comece com um modelo que combina com vocÃª.</p>
             </div>
           </li>
           <li>
             <span>2</span>
             <div>
               <strong>Deixe com a sua cara</strong>
-              <p>Textos, imagens e cores. Veja tudo na prévia.</p>
+              <p>Textos, imagens e cores. Veja tudo na prÃ©via.</p>
             </div>
           </li>
           <li>
@@ -353,12 +353,12 @@ function Gallery() {
         <div>
           <MessageSquare size={24} />
           <div>
-            <h2>Uma conversa também pode criar.</h2>
-            <p>O chat de personalização faz parte dos próximos passos.</p>
+            <h2>Uma conversa tambÃ©m pode criar.</h2>
+            <p>O chat de personalizaÃ§Ã£o faz parte dos prÃ³ximos passos.</p>
           </div>
         </div>
         <a className="text-link" href="#versoes">
-          Conheça os planos <ArrowRight size={18} />
+          ConheÃ§a os planos <ArrowRight size={18} />
         </a>
       </section>
     </main>
@@ -372,13 +372,13 @@ function Roadmap() {
       </a>
       <div className="roadmap-intro">
         <h1>
-          Um estúdio em construção.
+          Um estÃºdio em construÃ§Ã£o.
           <br />
           <span>Um caminho aberto.</span>
         </h1>
         <p>
-          A V2.0 já pode ser usada. Aqui está a evolução do projeto — cada etapa
-          tem entregas e critérios próprios, sem datas prometidas.
+          A V2.0 jÃ¡ pode ser usada. Aqui estÃ¡ a evoluÃ§Ã£o do projeto â€” cada etapa
+          tem entregas e critÃ©rios prÃ³prios, sem datas prometidas.
         </p>
         <a className="text-link" href="./docs/PLANO-VERSOES.md" download>
           Baixar o plano completo <Download size={17} />
@@ -390,7 +390,7 @@ function Roadmap() {
             <div className="version-number">
               {v.number}
               <span
-                className={v.status === "Disponível" ? "status live" : "status"}
+                className={v.status === "DisponÃ­vel" ? "status live" : "status"}
               >
                 {v.status}
               </span>
@@ -408,10 +408,10 @@ function Roadmap() {
         ))}
       </div>
       <a className="secondary-button" href="./docs/PLANO-V2.md" download>
-        Detalhes e próximas entregas da V2 <Download size={16} />
+        Detalhes e prÃ³ximas entregas da V2 <Download size={16} />
       </a>
       <p className="roadmap-footnote">
-        O chat precisará de um serviço de IA e backend próprios. A versão atual
+        O chat precisarÃ¡ de um serviÃ§o de IA e backend prÃ³prios. A versÃ£o atual
         funciona localmente no navegador e exporta os sites em HTML.
       </p>
     </main>

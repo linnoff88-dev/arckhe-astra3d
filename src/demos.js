@@ -1,75 +1,75 @@
-import { defaultConfig } from "./config.js";
-const start = "https://inematds.github.io/astra3d/#novo/";
+﻿import { defaultConfig } from "./config.js";
+const start = "https://linnoff88-dev.github.io/
 export function demoConfig(template) {
   const c = defaultConfig(template);
   c.contactLabel = "Criar um site como este";
   c.contactUrl = start + template;
   if (template === "portfolio") {
-    c.name = "Lia Costa · Design";
+    c.name = "Lia Costa Â· Design";
     c.title = "Boas ideias merecem\num novo olhar.";
     c.description =
-      "Identidades visuais e experiências digitais construídas com atenção às pessoas. Um portfólio conceitual para explorar o modelo Órbita.";
+      "Identidades visuais e experiÃªncias digitais construÃ­das com atenÃ§Ã£o Ã s pessoas. Um portfÃ³lio conceitual para explorar o modelo Ã“rbita.";
     c.about =
-      "Lia Costa é uma personagem fictícia criada para esta demonstração. Seu portfólio reúne três estudos conceituais sobre identidade, experiência e estratégia.\n\nExplore os trabalhos, abra os detalhes e role para ver o portal mudar de perspectiva. Você pode criar seu próprio site a partir desse modelo.";
+      "Lia Costa Ã© uma personagem fictÃ­cia criada para esta demonstraÃ§Ã£o. Seu portfÃ³lio reÃºne trÃªs estudos conceituais sobre identidade, experiÃªncia e estratÃ©gia.\n\nExplore os trabalhos, abra os detalhes e role para ver o portal mudar de perspectiva. VocÃª pode criar seu prÃ³prio site a partir desse modelo.";
     c.items = [
       {
         id: "item-1",
         title: "Casa do encontro",
         category: "Identidade visual",
         description:
-          "Um espaço cultural imaginário que aproxima histórias e pessoas.",
+          "Um espaÃ§o cultural imaginÃ¡rio que aproxima histÃ³rias e pessoas.",
         url: "",
-        body: "Projeto conceitual de demonstração.\n\nO desafio\nCriar uma identidade para uma casa cultural que recebe exposições, rodas de conversa e oficinas. A proposta parte de um símbolo de portas abertas.\n\nO processo\nA combinação de formas circulares e tipografia legível ajuda a organizar uma programação diversa. Uma paleta natural aproxima cartazes, sinalização e telas.\n\nA entrega proposta\nSistema visual, cartaz de programação e direção para um site. Não é um trabalho contratado nem um resultado comercial real.",
+        body: "Projeto conceitual de demonstraÃ§Ã£o.\n\nO desafio\nCriar uma identidade para uma casa cultural que recebe exposiÃ§Ãµes, rodas de conversa e oficinas. A proposta parte de um sÃ­mbolo de portas abertas.\n\nO processo\nA combinaÃ§Ã£o de formas circulares e tipografia legÃ­vel ajuda a organizar uma programaÃ§Ã£o diversa. Uma paleta natural aproxima cartazes, sinalizaÃ§Ã£o e telas.\n\nA entrega proposta\nSistema visual, cartaz de programaÃ§Ã£o e direÃ§Ã£o para um site. NÃ£o Ã© um trabalho contratado nem um resultado comercial real.",
       },
       {
         id: "item-2",
-        title: "Caminhos próximos",
-        category: "Experiência digital",
+        title: "Caminhos prÃ³ximos",
+        category: "ExperiÃªncia digital",
         description: "Uma forma simples de descobrir iniciativas do bairro.",
         url: "",
-        body: "Estudo conceitual de demonstração.\n\nO desafio\nComo tornar mais fácil encontrar uma oficina, feira ou atividade perto de casa?\n\nO processo\nO estudo organiza atividades por interesse, local e horário. As informações essenciais aparecem antes dos detalhes para ajudar na decisão.\n\nA proposta\nUma experiência acessível de descoberta de eventos. Este texto ilustra como apresentar contexto, processo e entrega no portfólio.",
+        body: "Estudo conceitual de demonstraÃ§Ã£o.\n\nO desafio\nComo tornar mais fÃ¡cil encontrar uma oficina, feira ou atividade perto de casa?\n\nO processo\nO estudo organiza atividades por interesse, local e horÃ¡rio. As informaÃ§Ãµes essenciais aparecem antes dos detalhes para ajudar na decisÃ£o.\n\nA proposta\nUma experiÃªncia acessÃ­vel de descoberta de eventos. Este texto ilustra como apresentar contexto, processo e entrega no portfÃ³lio.",
       },
       {
         id: "item-3",
         title: "Raiz e horizonte",
-        category: "Direção de arte",
-        description: "Memória e movimento em uma coleção editorial fictícia.",
+        category: "DireÃ§Ã£o de arte",
+        description: "MemÃ³ria e movimento em uma coleÃ§Ã£o editorial fictÃ­cia.",
         url: "",
-        body: "Estudo conceitual de demonstração.\n\nA ideia\nUma coleção de publicações sobre lugares que estão mudando. A direção de arte conecta registros de memória com formas que sugerem continuidade.\n\nAs escolhas\nMargens generosas, títulos claros e uma estrutura que oferece espaço às histórias. O projeto pode se desdobrar em impressos, exposição e arquivo digital.\n\nTodos os projetos desta demonstração são fictícios.",
+        body: "Estudo conceitual de demonstraÃ§Ã£o.\n\nA ideia\nUma coleÃ§Ã£o de publicaÃ§Ãµes sobre lugares que estÃ£o mudando. A direÃ§Ã£o de arte conecta registros de memÃ³ria com formas que sugerem continuidade.\n\nAs escolhas\nMargens generosas, tÃ­tulos claros e uma estrutura que oferece espaÃ§o Ã s histÃ³rias. O projeto pode se desdobrar em impressos, exposiÃ§Ã£o e arquivo digital.\n\nTodos os projetos desta demonstraÃ§Ã£o sÃ£o fictÃ­cios.",
       },
     ];
   } else if (template === "agency") {
-    c.name = "Estúdio Forma";
+    c.name = "EstÃºdio Forma";
     c.title = "Uma ideia encontra\nsua melhor forma.";
     c.description =
-      "Estratégia, identidade e presença digital. Conheça uma demonstração de como um estúdio pode apresentar seu trabalho com movimento.";
+      "EstratÃ©gia, identidade e presenÃ§a digital. ConheÃ§a uma demonstraÃ§Ã£o de como um estÃºdio pode apresentar seu trabalho com movimento.";
     c.about =
-      "O Estúdio Forma é uma marca fictícia criada para demonstrar este modelo. A proposta combina pensamento estratégico, direção de arte e desenvolvimento de experiências digitais.\n\nOs cases abaixo mostram como apresentar o desafio, o processo e a entrega. Não representam clientes reais ou resultados comerciais.";
+      "O EstÃºdio Forma Ã© uma marca fictÃ­cia criada para demonstrar este modelo. A proposta combina pensamento estratÃ©gico, direÃ§Ã£o de arte e desenvolvimento de experiÃªncias digitais.\n\nOs cases abaixo mostram como apresentar o desafio, o processo e a entrega. NÃ£o representam clientes reais ou resultados comerciais.";
     c.items = c.items.map((item, i) => ({
       ...item,
       title: [
-        "Semente · identidade",
-        "Vértice · experiência",
-        "Trama · direção de arte",
+        "Semente Â· identidade",
+        "VÃ©rtice Â· experiÃªncia",
+        "Trama Â· direÃ§Ã£o de arte",
       ][i],
       description: [
-        "Um sistema visual para uma iniciativa de educação imaginária.",
-        "Uma presença digital para um espaço criativo fictício.",
-        "Um estudo de linguagem visual inspirado em conexões.",
+        "Um sistema visual para uma iniciativa de educaÃ§Ã£o imaginÃ¡ria.",
+        "Uma presenÃ§a digital para um espaÃ§o criativo fictÃ­cio.",
+        "Um estudo de linguagem visual inspirado em conexÃµes.",
       ][i],
       body: [
-        "Case conceitual.\n\nDesafio\nApresentar uma iniciativa educacional com linguagem clara e acolhedora.\n\nProcesso\nOrganizar a mensagem, desenhar uma identidade e explorar aplicações para materiais e ambiente digital.\n\nEntrega proposta\nSistema de identidade, apresentação institucional e direção visual para uma página de inscrição. Não houve cliente ou venda real neste exemplo.",
-        "Case conceitual.\n\nDesafio\nReunir programação, apresentação do espaço e contato em uma experiência fácil de explorar.\n\nProcesso\nDefinir uma ordem de leitura, testar navegação e criar uma direção de interface.\n\nEntrega proposta\nUm site responsivo com informações essenciais e espaço para mostrar projetos.",
-        "Case conceitual.\n\nDesafio\nCriar uma linguagem que represente a colaboração entre diferentes especialidades.\n\nProcesso\nEstudar curvas, encontros e intervalos entre elementos. A escultura do início da página é um exemplo dessa exploração.\n\nEntrega proposta\nDireção de arte para imagens de campanha e uma apresentação digital. Este é um exercício de demonstração.",
+        "Case conceitual.\n\nDesafio\nApresentar uma iniciativa educacional com linguagem clara e acolhedora.\n\nProcesso\nOrganizar a mensagem, desenhar uma identidade e explorar aplicaÃ§Ãµes para materiais e ambiente digital.\n\nEntrega proposta\nSistema de identidade, apresentaÃ§Ã£o institucional e direÃ§Ã£o visual para uma pÃ¡gina de inscriÃ§Ã£o. NÃ£o houve cliente ou venda real neste exemplo.",
+        "Case conceitual.\n\nDesafio\nReunir programaÃ§Ã£o, apresentaÃ§Ã£o do espaÃ§o e contato em uma experiÃªncia fÃ¡cil de explorar.\n\nProcesso\nDefinir uma ordem de leitura, testar navegaÃ§Ã£o e criar uma direÃ§Ã£o de interface.\n\nEntrega proposta\nUm site responsivo com informaÃ§Ãµes essenciais e espaÃ§o para mostrar projetos.",
+        "Case conceitual.\n\nDesafio\nCriar uma linguagem que represente a colaboraÃ§Ã£o entre diferentes especialidades.\n\nProcesso\nEstudar curvas, encontros e intervalos entre elementos. A escultura do inÃ­cio da pÃ¡gina Ã© um exemplo dessa exploraÃ§Ã£o.\n\nEntrega proposta\nDireÃ§Ã£o de arte para imagens de campanha e uma apresentaÃ§Ã£o digital. Este Ã© um exercÃ­cio de demonstraÃ§Ã£o.",
       ][i],
     }));
   } else {
     c.name = "Caderno aberto";
     c.title = "Uma pausa para\nabrir novas ideias.";
     c.description =
-      "Ensaios breves sobre criatividade, tecnologia e processo. Leia, busque por uma palavra ou explore as categorias desta publicação de demonstração.";
+      "Ensaios breves sobre criatividade, tecnologia e processo. Leia, busque por uma palavra ou explore as categorias desta publicaÃ§Ã£o de demonstraÃ§Ã£o.";
     c.about =
-      "Caderno aberto é uma publicação fictícia criada para você experimentar este modelo. Os três textos são exemplos originais e podem ser lidos na íntegra.\n\nExperimente buscar “ferramentas” e selecionar uma categoria. Depois, personalize o modelo com seus próprios artigos.";
+      "Caderno aberto Ã© uma publicaÃ§Ã£o fictÃ­cia criada para vocÃª experimentar este modelo. Os trÃªs textos sÃ£o exemplos originais e podem ser lidos na Ã­ntegra.\n\nExperimente buscar â€œferramentasâ€ e selecionar uma categoria. Depois, personalize o modelo com seus prÃ³prios artigos.";
   }
   return c;
 }

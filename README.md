@@ -1,10 +1,10 @@
-﻿# Astra3D
+# Astra3D
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 Um estÃºdio visual para personalizar e exportar sites com cenas 3D originais.
 
-**[Abrir o editor](https://inematds.github.io/astra3d/)** Â· **[Guia de uso](https://inematds.github.io/astra3d/guia/)** Â· **[Plano de todas as versÃµes](docs/PLANO-VERSOES.md)**
+**[Abrir o editor](https://linnoff88-dev.github.io/ Â· **[Guia de uso](https://linnoff88-dev.github.io/ Â· **[Plano de todas as versÃµes](docs/PLANO-VERSOES.md)**
 
 ![Astra3D â€” crie seu site](capa/capa.png)
 
@@ -18,7 +18,7 @@ Um estÃºdio visual para personalizar e exportar sites com cenas 3D originais.
 - AtÃ© cinco versÃµes salvas por projeto, alÃ©m de desfazer/refazer durante a sessÃ£o.
 - Backup JSON de toda a biblioteca e importaÃ§Ã£o como novas cÃ³pias.
 - MigraÃ§Ã£o dos rascunhos V1 e detecÃ§Ã£o de conflito entre abas.
-- [DemonstraÃ§Ã£o Ã“rbita](https://inematds.github.io/astra3d/demos/portfolio/), [Forma](https://inematds.github.io/astra3d/demos/agency/) e [Caderno](https://inematds.github.io/astra3d/demos/journal/): sites completos sem o editor.
+- [DemonstraÃ§Ã£o Ã“rbita](https://linnoff88-dev.github.io/ [Forma](https://linnoff88-dev.github.io/ e [Caderno](https://linnoff88-dev.github.io/ sites completos sem o editor.
 - ImportaÃ§Ã£o/exportaÃ§Ã£o JSON e download de um HTML independente, com fontes e cena incluÃ­das.
 - Movimento reduzido e conteÃºdo HTML acessÃ­vel mesmo sem WebGL.
 
@@ -63,4 +63,4 @@ CÃ³digo original sob MIT. Bibliotecas e fontes mantÃªm suas prÃ³prias lice
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
