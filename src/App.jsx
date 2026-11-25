@@ -88,12 +88,12 @@ function App() {
           document.getElementById("main")?.focus();
         }}
       >
-        Pular para o conteÃºdo
+        Pular para o conteêÂºdo
       </a>
       {!editor && (
         <header className="app-header">
           <Logo />
-          <nav aria-label="NavegaÃ§Ã£o principal">
+          <nav aria-label="NavegaêÂ§êÂ£o principal">
             <a
               href="#modelos"
               aria-current={route === "modelos" ? "page" : undefined}
@@ -110,7 +110,7 @@ function App() {
               href="#versoes"
               aria-current={route === "versoes" ? "page" : undefined}
             >
-              PrÃ³ximas versÃµes
+              PrêÂ³ximas versêÂµes
             </a>
             <a href={GUIDE}>
               Guia de uso <ArrowUpRight size={13} />
@@ -118,11 +118,11 @@ function App() {
           </nav>
           <a
             className="community-link"
-            href="https://ARCKHÉ AI"
+            href="https://ARCKHê AI"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Uma criaÃ§Ã£o ARCKHÉ <ArrowUpRight size={14} />
+            Uma criaêÂ§êÂ£o ARCKHê <ArrowUpRight size={14} />
           </a>
         </header>
       )}
@@ -130,7 +130,7 @@ function App() {
         <Suspense
           fallback={
             <main id="main" tabIndex={-1} className="loading-editor">
-              Preparando seu estÃºdio...
+              Preparando seu estêÂºdio...
             </main>
           }
         >
@@ -154,17 +154,17 @@ function App() {
       {!editor && (
         <footer className="app-footer">
           <Logo />
-          <p>Ferramentas para transformar ideias em presenÃ§a.</p>
+          <p>Ferramentas para transformar ideias em presenêÂ§a.</p>
           <div>
             <a
-              href="https://ARCKHÉ AI"
+              href="https://ARCKHê AI"
               target="_blank"
               rel="noopener noreferrer"
             >
-              ARCKHÉ AI â†—
+              ARCKHê AI ê¢â â
             </a>
             <a href={REPO} target="_blank" rel="noopener noreferrer">
-              <Code2 size={16} /> CÃ³digo aberto
+              <Code2 size={16} /> CêÂ³digo aberto
             </a>
           </div>
         </footer>
@@ -174,29 +174,29 @@ function App() {
 }
 function Gallery() {
   const [filter, setFilter] = useState("Todos");
-  const categories = ["Todos", "PortfÃ³lio", "AgÃªncia", "PublicaÃ§Ã£o"];
+  const categories = ["Todos", "PortfêÂ³lio", "AgêÂªncia", "PublicaêÂ§êÂ£o"];
   return (
     <main id="main" tabIndex={-1} className="gallery-main">
       <section className="gallery-intro">
         <div>
           <h1>
-            Seu prÃ³ximo site.
+            Seu prêÂ³ximo site.
             <br />
-            <span>Com outra dimensÃ£o.</span>
+            <span>Com outra dimensêÂ£o.</span>
           </h1>
           <p>
-            Escolha um ponto de partida, dÃª o seu toque
-            <br className="desktop-break" /> e leve uma experiÃªncia 3D para o
+            Escolha um ponto de partida, dêÂª o seu toque
+            <br className="desktop-break" /> e leve uma experiêÂªncia 3D para o
             mundo.
           </p>
         </div>
         <div className="intro-note">
           <span className="note-dot" />
-          Seu conteÃºdo. Seu site.
+          Seu conteêÂºdo. Seu site.
           <p>
-            Sem conta. Sem cÃ³digo.
+            Sem conta. Sem cêÂ³digo.
             <br />
-            Feito para vocÃª experimentar.
+            Feito para vocêÂª experimentar.
           </p>
           <a href={GUIDE}>
             Como funciona <ArrowUpRight size={17} />
@@ -216,7 +216,7 @@ function Gallery() {
               </button>
             ))}
           </div>
-          <span className="model-count">3 modelos para comeÃ§ar</span>
+          <span className="model-count">3 modelos para comeêÂ§ar</span>
         </div>
         <div className="template-grid">
           {templates
@@ -233,15 +233,15 @@ function Gallery() {
                     {t.id === "portfolio"
                       ? "um novo olhar"
                       : t.id === "agency"
-                        ? "forma / estÃºdio"
+                        ? "forma / estêÂºdio"
                         : "notas de um caderno"}
                   </span>
                   <span className="mini-title">
                     {t.id === "portfolio" ? (
                       <>
-                        AlÃ©m
+                        AlêÂ©m
                         <br />
-                        do Ã³bvio.
+                        do êÂ³bvio.
                       </>
                     ) : t.id === "agency" ? (
                       <>
@@ -274,7 +274,7 @@ function Gallery() {
                     </Suspense>
                   </div>
                   <span className="visual-bottom">
-                    {t.kind} Â· 3D interativo
+                    {t.kind} êÂ· 3D interativo
                     <span>
                       Explorar <ArrowUpRight size={15} />
                     </span>
@@ -298,9 +298,9 @@ function Gallery() {
                     href={`./demos/${t.id}/`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Ver demonstraÃ§Ã£o ${t.name}`}
+                    aria-label={`Ver demonstraêÂ§êÂ£o ${t.name}`}
                   >
-                    Ver demonstraÃ§Ã£o <ExternalLink size={14} />
+                    Ver demonstraêÂ§êÂ£o <ExternalLink size={14} />
                   </a>
                   <a
                     href={`#novo/${t.id}`}
@@ -312,7 +312,7 @@ function Gallery() {
                 <div className="template-tags">
                   <span>{t.kind}</span>
                   <span>Responsivo</span>
-                  <span>ExportÃ¡vel</span>
+                  <span>ExportêÂ¡vel</span>
                 </div>
               </article>
             ))}
@@ -329,15 +329,15 @@ function Gallery() {
           <li>
             <span>1</span>
             <div>
-              <strong>Escolha a experiÃªncia</strong>
-              <p>Comece com um modelo que combina com vocÃª.</p>
+              <strong>Escolha a experiêÂªncia</strong>
+              <p>Comece com um modelo que combina com vocêÂª.</p>
             </div>
           </li>
           <li>
             <span>2</span>
             <div>
               <strong>Deixe com a sua cara</strong>
-              <p>Textos, imagens e cores. Veja tudo na prÃ©via.</p>
+              <p>Textos, imagens e cores. Veja tudo na prêÂ©via.</p>
             </div>
           </li>
           <li>
@@ -353,12 +353,12 @@ function Gallery() {
         <div>
           <MessageSquare size={24} />
           <div>
-            <h2>Uma conversa tambÃ©m pode criar.</h2>
-            <p>O chat de personalizaÃ§Ã£o faz parte dos prÃ³ximos passos.</p>
+            <h2>Uma conversa tambêÂ©m pode criar.</h2>
+            <p>O chat de personalizaêÂ§êÂ£o faz parte dos prêÂ³ximos passos.</p>
           </div>
         </div>
         <a className="text-link" href="#versoes">
-          ConheÃ§a os planos <ArrowRight size={18} />
+          ConheêÂ§a os planos <ArrowRight size={18} />
         </a>
       </section>
     </main>
@@ -372,13 +372,13 @@ function Roadmap() {
       </a>
       <div className="roadmap-intro">
         <h1>
-          Um estÃºdio em construÃ§Ã£o.
+          Um estêÂºdio em construêÂ§êÂ£o.
           <br />
           <span>Um caminho aberto.</span>
         </h1>
         <p>
-          A V2.0 jÃ¡ pode ser usada. Aqui estÃ¡ a evoluÃ§Ã£o do projeto â€” cada etapa
-          tem entregas e critÃ©rios prÃ³prios, sem datas prometidas.
+          A V2.0 jêÂ¡ pode ser usada. Aqui estêÂ¡ a evoluêÂ§êÂ£o do projeto ê¢â¬â cada etapa
+          tem entregas e critêÂ©rios prêÂ³prios, sem datas prometidas.
         </p>
         <a className="text-link" href="./docs/PLANO-VERSOES.md" download>
           Baixar o plano completo <Download size={17} />
@@ -390,7 +390,7 @@ function Roadmap() {
             <div className="version-number">
               {v.number}
               <span
-                className={v.status === "DisponÃ­vel" ? "status live" : "status"}
+                className={v.status === "DisponêÂ­vel" ? "status live" : "status"}
               >
                 {v.status}
               </span>
@@ -408,10 +408,10 @@ function Roadmap() {
         ))}
       </div>
       <a className="secondary-button" href="./docs/PLANO-V2.md" download>
-        Detalhes e prÃ³ximas entregas da V2 <Download size={16} />
+        Detalhes e prêÂ³ximas entregas da V2 <Download size={16} />
       </a>
       <p className="roadmap-footnote">
-        O chat precisarÃ¡ de um serviÃ§o de IA e backend prÃ³prios. A versÃ£o atual
+        O chat precisarêÂ¡ de um serviêÂ§o de IA e backend prêÂ³prios. A versêÂ£o atual
         funciona localmente no navegador e exporta os sites em HTML.
       </p>
     </main>

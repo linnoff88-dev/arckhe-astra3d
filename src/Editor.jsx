@@ -176,7 +176,7 @@ function Editor({ project }) {
       );
       setVersionLabel("");
       setNotice(
-        "Versão salva. Você poderá restaurá-la mesmo depois de fechar o editor.",
+        "Versêo salva. Você poderá restaurá-la mesmo depois de fechar o editor.",
       );
     } catch {
     } finally {
@@ -196,7 +196,7 @@ function Editor({ project }) {
         future: [],
       }));
       setRestoreVersion(null);
-      setNotice("Versão restaurada. O estado anterior também foi guardado.");
+      setNotice("Versêo restaurada. O estado anterior também foi guardado.");
     } catch {
     } finally {
       setVersionBusy(false);
@@ -265,7 +265,7 @@ function Editor({ project }) {
     } catch (err) {
       setNotice(
         err instanceof SyntaxError
-          ? "Não foi possível ler o JSON. Escolha um projeto exportado pelo Astra3D."
+          ? "Nêo foi possível ler o JSON. Escolha um projeto exportado pelo Astra3D."
           : err.message,
       );
     }
@@ -285,7 +285,7 @@ function Editor({ project }) {
       setNotice("Imagem adicionada ao projeto.");
     } catch (err) {
       setNotice(
-        err.message || "Não foi possível abrir a imagem. Tente outro arquivo.",
+        err.message || "Nêo foi possível abrir a imagem. Tente outro arquivo.",
       );
     } finally {
       setBusy(false);
@@ -332,7 +332,7 @@ function Editor({ project }) {
             ? "Salvando..."
             : saved
               ? "Salvo neste navegador"
-              : "Alterações não salvas"}
+              : "Alterações nêo salvas"}
         </div>
         <div className="editor-actions">
           <button
@@ -399,7 +399,7 @@ function Editor({ project }) {
           <div
             className="editor-tabs"
             role="tablist"
-            aria-label="Opções de personalização"
+            aria-label="Opções de personalizaçêo"
             onKeyDown={(event) => {
               const ids = ["content", "style", "sections"];
               const i = ids.indexOf(tab);
@@ -457,7 +457,7 @@ function Editor({ project }) {
                 <Field label="Chamada principal">
                   {textInput("title", 160, true)}
                 </Field>
-                <Field label="Apresentação">
+                <Field label="Apresentaçêo">
                   {textInput("description", 500, true)}
                 </Field>
                 <Field label="Sobre">{textInput("about", 2000, true)}</Field>
@@ -491,13 +491,13 @@ function Editor({ project }) {
                 </div>
                 {config.image && (
                   <Field
-                    label="Descrição da imagem"
+                    label="Descriçêo da imagem"
                     help="Descreva a imagem para quem usa leitor de tela."
                   >
                     {textInput("imageAlt", 200)}
                   </Field>
                 )}
-                <Field label="Texto do botão de contato">
+                <Field label="Texto do botêo de contato">
                   {textInput("contactLabel", 60)}
                 </Field>
                 <Field
@@ -513,8 +513,8 @@ function Editor({ project }) {
                 </Field>
                 {linkInvalid && (
                   <p className="field-error">
-                    Link inválido. Use um endereço completo; ele não será
-                    incluído na exportação.
+                    Link inválido. Use um endereço completo; ele nêo será
+                    incluído na exportaçêo.
                   </p>
                 )}
               </>
@@ -723,7 +723,7 @@ function Editor({ project }) {
                 uma nova substitui a mais antiga quando o limite é atingido.
               </p>
               <label className="field">
-                <span>Nome da versão (opcional)</span>
+                <span>Nome da versêo (opcional)</span>
                 <input
                   value={versionLabel}
                   maxLength={80}
@@ -736,7 +736,7 @@ function Editor({ project }) {
                 disabled={versionBusy || !saved}
                 onClick={saveVersion}
               >
-                Salvar versão
+                Salvar versêo
               </button>
               <ul>
                 {record.snapshots.map((snapshot) => (
@@ -749,8 +749,8 @@ function Editor({ project }) {
                     </div>
                     <button
                       className="icon-button"
-                      aria-label={`Restaurar versão ${snapshot.label}`}
-                      title="Restaurar versão"
+                      aria-label={`Restaurar versêo ${snapshot.label}`}
+                      title="Restaurar versêo"
                       disabled={versionBusy || !saved}
                       onClick={() => setRestoreVersion(snapshot)}
                     >
@@ -759,7 +759,7 @@ function Editor({ project }) {
                   </li>
                 ))}
               </ul>
-              {!record.snapshots.length && <p>Nenhuma versão salva ainda.</p>}
+              {!record.snapshots.length && <p>Nenhuma versêo salva ainda.</p>}
             </details>
             <div className="project-tools">
               <button
@@ -865,10 +865,10 @@ function Editor({ project }) {
           ref={restoreRef}
           onCancel={() => setRestoreVersion(null)}
         >
-          <h2>Restaurar esta versão?</h2>
+          <h2>Restaurar esta versêo?</h2>
           <p>
             O conteúdo voltará para “{restoreVersion.label}”. O estado atual
-            será guardado como “Antes da restauração”.
+            será guardado como “Antes da restauraçêo”.
           </p>
           <div>
             <button
@@ -884,7 +884,7 @@ function Editor({ project }) {
               disabled={versionBusy}
               onClick={restoreSavedVersion}
             >
-              {versionBusy ? "Restaurando..." : "Restaurar versão"}
+              {versionBusy ? "Restaurando..." : "Restaurar versêo"}
             </button>
           </div>
         </dialog>
@@ -898,7 +898,7 @@ function Editor({ project }) {
           <h2>Restaurar o modelo?</h2>
           <p>
             Textos, imagem e aparência voltam ao exemplo inicial. Você pode
-            desfazer essa ação durante esta sessão.
+            desfazer essa açêo durante esta sessêo.
           </p>
           <div>
             <button

@@ -128,7 +128,7 @@ export default function Projects() {
     <main id="main" tabIndex={-1} className="projects-main">
       <div className="projects-heading">
         <div>
-          <h1>Seu espaço de criação.</h1>
+          <h1>Seu espaço de criaçêo.</h1>
           <p>
             Sites em andamento, ideias para depois.
             <br />
@@ -234,7 +234,7 @@ export default function Projects() {
       ) : (
         <>
           <p className="results-count" role="status">
-            {visible.length} projeto(s) nesta visualização
+            {visible.length} projeto(s) nesta visualizaçêo
           </p>
           <div className="project-list">
             {visible.map((p) => {
@@ -278,7 +278,7 @@ export default function Projects() {
                         </button>
                         <button
                           type="button"
-                          aria-label="Cancelar renomeação"
+                          aria-label="Cancelar renomeaçêo"
                           onClick={() => setRenaming(null)}
                         >
                           <X size={18} />
@@ -292,7 +292,7 @@ export default function Projects() {
                     </p>
                     <small>
                       Atualizado em {date(p.updatedAt)} · {p.snapshots.length}{" "}
-                      versão(ões) salva(s)
+                      versêo(ões) salva(s)
                     </small>
                   </div>
                   <div className="project-row-actions">

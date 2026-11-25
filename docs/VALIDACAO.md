@@ -1,33 +1,33 @@
-# ValidaÃ§Ã£o da V1
+# Validaçêo da V1
 
-Executada em 13/09/2026, com build de produÃ§Ã£o.
+Executada em 13/09/2026, com build de produçêo.
 
-- `npm test`: 7 testes aprovados. Round trip de configuraÃ§Ã£o, schema invÃ¡lido, URLs, descarte de conteÃºdo nÃ£o permitido, escape contextual contra injeÃ§Ã£o, seÃ§Ãµes e nomes de download.
-- `npm run test:e2e`: 8 testes aprovados em Chromium headless. EdiÃ§Ã£o/persistÃªncia/histÃ³rico, JSON entre modelos, HTML aberto como arquivo offline, conteÃºdo hostil tratado como texto, busca/categoria/leitura, imagem/reset, uso mÃ³vel e tema do guia, conteÃºdo sem WebGL e navegaÃ§Ã£o de abas por teclado.
+- `npm test`: 7 testes aprovados. Round trip de configuraçêo, schema inválido, URLs, descarte de conteúdo nêo permitido, escape contextual contra injeçêo, seções e nomes de download.
+- `npm run test:e2e`: 8 testes aprovados em Chromium headless. Ediçêo/persistência/histórico, JSON entre modelos, HTML aberto como arquivo offline, conteúdo hostil tratado como texto, busca/categoria/leitura, imagem/reset, uso móvel e tema do guia, conteúdo sem WebGL e navegaçêo de abas por teclado.
 - `npm run build`: aprovado. App inicial separado do editor e da biblioteca 3D; recursos compilados e locais.
-- InspeÃ§Ã£o visual: galeria/editor desktop e mobile, guia mobile. Largura do documento igual Ã  viewport nos cinco casos; mobile a 390 px. A revisÃ£o independente verificou identidade, composiÃ§Ã£o e contraste e originou correÃ§Ãµes de foco, abas, placeholder e guia.
+- Inspeçêo visual: galeria/editor desktop e mobile, guia mobile. Largura do documento igual à viewport nos cinco casos; mobile a 390 px. A revisêo independente verificou identidade, composiçêo e contraste e originou correções de foco, abas, placeholder e guia.
 
-## Limites da evidÃªncia
+## Limites da evidência
 
-Testes mÃ³veis usam viewport em Chromium, nÃ£o um aparelho fÃ­sico. Ainda nÃ£o hÃ¡ validaÃ§Ã£o em Safari/iOS nem estudo de desempenho em aparelhos de entrada. NÃ£o hÃ¡ backend, chat, checkout ou publicaÃ§Ã£o de sites de usuÃ¡rios nesta versÃ£o. Os links de contato sÃ³ terÃ£o destino real quando preenchidos por quem cria o site.
+Testes móveis usam viewport em Chromium, nêo um aparelho físico. Ainda nêo há validaçêo em Safari/iOS nem estudo de desempenho em aparelhos de entrada. Nêo há backend, chat, checkout ou publicaçêo de sites de usuários nesta versêo. Os links de contato só terêo destino real quando preenchidos por quem cria o site.
 
-O arquivo exportado usa fontes e runtime incluÃ­dos; acessar links externos, naturalmente, exige conexÃ£o. O guia utiliza Google Fonts conforme o template ARCKHÉ, com fallback de fonte do navegador.
+O arquivo exportado usa fontes e runtime incluídos; acessar links externos, naturalmente, exige conexêo. O guia utiliza Google Fonts conforme o template ARCKH�, com fallback de fonte do navegador.
 
-## Parecer final da revisÃ£o visual
+## Parecer final da revisêo visual
 
-**Aprovado.** Os cinco achados foram encerrados: foco do link de salto, navegaÃ§Ã£o de abas, contraste do placeholder, largura do guia no celular e renderizaÃ§Ã£o das cenas mÃ³veis. As capturas de Forma e Caderno apÃ³s rolar atÃ© os respectivos cards confirmaram a renderizaÃ§Ã£o. Canvas fora da viewport pode aparecer vazio em captura da pÃ¡gina inteira por causa da suspensÃ£o de renderizaÃ§Ã£o; isso nÃ£o ocorre ao explorar os modelos na tela.
+**Aprovado.** Os cinco achados foram encerrados: foco do link de salto, navegaçêo de abas, contraste do placeholder, largura do guia no celular e renderizaçêo das cenas móveis. As capturas de Forma e Caderno após rolar até os respectivos cards confirmaram a renderizaçêo. Canvas fora da viewport pode aparecer vazio em captura da página inteira por causa da suspensêo de renderizaçêo; isso nêo ocorre ao explorar os modelos na tela.
 
 
-# ValidaÃ§Ã£o da V2.0
+# Validaçêo da V2.0
 
-Executada em 13/09/2026, com build de produÃ§Ã£o.
+Executada em 13/09/2026, com build de produçêo.
 
-- `npm test`: 17 testes aprovados, incluindo migraÃ§Ã£o idempotente, duplicaÃ§Ã£o independente, revisÃµes concorrentes, checkpoints persistentes, importaÃ§Ã£o integral e rollback do lote em falha.
-- `npm run test:e2e`: 15 testes aprovados em Chromium. Os sete novos fluxos cobrem as trÃªs demonstraÃ§Ãµes, cÃ³pia do exemplo, biblioteca mÃ³vel, backup, restauraÃ§Ã£o, migraÃ§Ã£o e conflito entre abas.
-- `npm run build`: aprovado; trÃªs pÃ¡ginas de demonstraÃ§Ã£o geradas pelo mesmo renderizador do editor.
-- Capturas desktop (1440 px) e mobile (390 px) da galeria, biblioteca preenchida e demonstraÃ§Ã£o. Sem transbordamento horizontal observado.
-- Detector executado uma vez: avisos do guia correspondem ao template ARCKHÉ preservado; recomendaÃ§Ãµes de tokens do app sÃ£o documentais.
+- `npm test`: 17 testes aprovados, incluindo migraçêo idempotente, duplicaçêo independente, revisões concorrentes, checkpoints persistentes, importaçêo integral e rollback do lote em falha.
+- `npm run test:e2e`: 15 testes aprovados em Chromium. Os sete novos fluxos cobrem as três demonstrações, cópia do exemplo, biblioteca móvel, backup, restauraçêo, migraçêo e conflito entre abas.
+- `npm run build`: aprovado; três páginas de demonstraçêo geradas pelo mesmo renderizador do editor.
+- Capturas desktop (1440 px) e mobile (390 px) da galeria, biblioteca preenchida e demonstraçêo. Sem transbordamento horizontal observado.
+- Detector executado uma vez: avisos do guia correspondem ao template ARCKH� preservado; recomendações de tokens do app sêo documentais.
 
-Os limites de aparelhos e navegadores descritos acima continuam vÃ¡lidos. Dados ficam neste navegador; nÃ£o hÃ¡ sincronizaÃ§Ã£o na nuvem. Backup guarda atÃ© 100 projetos/64 MB por arquivo e checkpoints sÃ£o limitados aos cinco mais recentes por projeto.
+Os limites de aparelhos e navegadores descritos acima continuam válidos. Dados ficam neste navegador; nêo há sincronizaçêo na nuvem. Backup guarda até 100 projetos/64 MB por arquivo e checkpoints sêo limitados aos cinco mais recentes por projeto.
 
-Parecer independente V2: **aprovado no escopo revisado**, sem achados materiais na biblioteca, galeria e entrada das demonstraÃ§Ãµes. RevisÃ£o baseada em seis capturas e leitura de cÃ³digo; nÃ£o substitui os testes funcionais nem comprova navegadores/aparelhos nÃ£o testados.
+Parecer independente V2: **aprovado no escopo revisado**, sem achados materiais na biblioteca, galeria e entrada das demonstrações. Revisêo baseada em seis capturas e leitura de código; nêo substitui os testes funcionais nem comprova navegadores/aparelhos nêo testados.

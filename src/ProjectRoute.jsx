@@ -21,7 +21,7 @@ export default function ProjectRoute({ route }) {
           kind === "usar"
             ? await projects.create(
                 demoConfig(value),
-                "Demonstração · " + demoConfig(value).name,
+                "Demonstraçêo · " + demoConfig(value).name,
               )
             : await projects.fromTemplate(value, kind === "novo");
         if (current) navigateProject(p.id);

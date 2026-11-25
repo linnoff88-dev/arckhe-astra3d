@@ -1,6 +1,6 @@
 ﻿# Astra3D
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 A visual studio for customizing and exporting websites with original 3D scenes.
 
@@ -10,7 +10,7 @@ A visual studio for customizing and exporting websites with original 3D scenes.
 
 ## Available in V2.0
 
-- Ã“rbita (portfolio), Forma (agency), and Caderno (publication).
+- ê“rbita (portfolio), Forma (agency), and Caderno (publication).
 - Visual editor with text, local images, themes, fonts, motion, and sections.
 - Desktop/mobile preview using the same HTML as the export.
 - Up to six projects or articles; reading details; search/category in Caderno.
@@ -18,7 +18,7 @@ A visual studio for customizing and exporting websites with original 3D scenes.
 - Up to five saved versions per project, plus undo/redo during the session.
 - JSON backup of the entire library and import as new copies.
 - Migration of V1 drafts and detection of conflicts between tabs.
-- [Ã“rbita demo](https://linnoff88-dev.github.io/ [Forma](https://linnoff88-dev.github.io/ and [Caderno](https://linnoff88-dev.github.io/ complete websites without the editor.
+- [ê“rbita demo](https://linnoff88-dev.github.io/ [Forma](https://linnoff88-dev.github.io/ and [Caderno](https://linnoff88-dev.github.io/ complete websites without the editor.
 - JSON import/export and download of a standalone HTML file, with fonts and scene included.
 - Reduced motion and accessible HTML content even without WebGL.
 

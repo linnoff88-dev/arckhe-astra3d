@@ -1,4 +1,4 @@
-﻿import {
+ï»¿import {
   validateConfig,
   themes,
   escapeHtml as e,
@@ -63,7 +63,7 @@ function interactions() {
       item.body || item.description;
     article.querySelector(".article-meta").textContent =
       item.category +
-      " Â· " +
+      " êÂ· " +
       Math.max(
         1,
         Math.ceil((item.body || item.description).split(/\s+/).length / 200),
@@ -102,31 +102,31 @@ export function buildSite(raw, { runtime = "", fonts = "", css = "" } = {}) {
     t = themes[c.theme];
   const workTitle =
     c.template === "journal"
-      ? "Ãšltimas notas"
+      ? "êÅ¡ltimas notas"
       : c.template === "agency"
-        ? "Projetos com intenÃ§Ã£o"
+        ? "Projetos com intenêÂ§êÂ£o"
         : "Trabalhos selecionados";
   const contact = c.contactUrl
-    ? `<a class="action" href="${e(c.contactUrl)}" target="_blank" rel="noopener noreferrer">${e(c.contactLabel)} <span aria-hidden="true">â†—</span></a>`
+    ? `<a class="action" href="${e(c.contactUrl)}" target="_blank" rel="noopener noreferrer">${e(c.contactLabel)} <span aria-hidden="true">ê¢â â</span></a>`
     : "";
   const section = (id, title) => `<a href="#${id}">${title}</a>`;
   const items = c.items
     .map(
       (item, i) =>
-        `<article class="item"><div class="item-art" aria-hidden="true"><span></span></div><span class="item-category">${e(item.category)}</span><h3>${e(item.title)}</h3><p>${e(item.description)}</p><button type="button" class="read-button" data-read="${item.id}">${c.template === "journal" ? "Ler texto" : "Conhecer projeto"} <span aria-hidden="true">â†—</span></button></article>`,
+        `<article class="item"><div class="item-art" aria-hidden="true"><span></span></div><span class="item-category">${e(item.category)}</span><h3>${e(item.title)}</h3><p>${e(item.description)}</p><button type="button" class="read-button" data-read="${item.id}">${c.template === "journal" ? "Ler texto" : "Conhecer projeto"} <span aria-hidden="true">ê¢â â</span></button></article>`,
     )
     .join("");
   const categories = [...new Set(c.items.map((x) => x.category))];
   const script = `${runtime}\nwindow.ASTRA_CONFIG=${scriptJson(c)};window.ASTRA_THEME=${scriptJson(t)};(${interactions.toString()})();`;
-  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${e(c.description)}"><meta name="theme-color" content="${t.bg}"><title>${e(c.name)} â€” ${e(c.title.replace(/\n/g, " "))}</title><style>${fonts}\n:root{--bg:${t.bg};--ink:${t.ink};--accent:${t.accent};--soft:${t.soft};--display:'${c.typography === "sans" ? "Manrope" : "DM Serif Display"}';--weight:${c.typography === "sans" ? 700 : 400}}${css}</style></head><body class="${c.template} ${c.motion === "none" ? "no-motion" : ""}">
- <a class="sr-only" href="#site-main">Pular para o conteÃºdo</a>
- <header class="site-nav"><a class="brand" href="#top">${e(c.name)}</a><nav class="nav-links" aria-label="NavegaÃ§Ã£o principal">${c.showAbout ? section("about", "Sobre") : ""}${c.showWork ? section("work", c.template === "journal" ? "Textos" : "Projetos") : ""}${c.showContact ? section("contact", "Contato") : ""}</nav></header>
- ${c.demo ? '<p class="demo-note">ConteÃºdo de exemplo Â· personalize com suas informaÃ§Ãµes antes de publicar.</p>' : ""}
- <main id="site-main" tabindex="-1"><section class="hero" id="top"><div class="hero-copy"><h1>${e(c.title)}</h1><p>${e(c.description)}</p>${contact || (c.showWork ? `<a class="action" href="#work">${c.template === "journal" ? "Explorar as notas" : "Explorar o trabalho"} <span aria-hidden="true">â†˜</span></a>` : "")}</div><div class="hero-art"><div id="scene" class="scene-host" aria-hidden="true"><div class="fallback-art"></div></div>${c.image ? `<img class="portrait" src="${e(c.image)}" alt="${e(c.imageAlt || c.name)}" width="500" height="650">` : ""}</div><span class="scroll-note">${c.motion === "none" ? "Explore no seu ritmo" : "Role para descobrir outra perspectiva"} â†“</span></section>
- ${c.showAbout ? `<section class="content-section about" id="about"><h2>${c.template === "agency" ? "Um estÃºdio.\nMuitas perspectivas." : c.template === "journal" ? "Por trÃ¡s das palavras" : "Prazer, " + e(c.name) + "."}</h2><p>${e(c.about)}</p></section>` : ""}
- ${c.showWork ? `<section class="content-section" id="work"><div class="section-head"><h2>${workTitle}</h2><span>${c.items.length} ${c.template === "journal" ? "textos" : "projetos"}</span></div>${c.template === "journal" ? `<div class="search-row"><label class="sr-only" for="article-search">Buscar textos</label><input id="article-search" type="search" placeholder="Buscar uma ideia..."><label class="sr-only" for="category-filter">Categoria</label><select id="category-filter"><option value="">Todas as categorias</option>${categories.map((x) => `<option value="${e(x)}">${e(x)}</option>`).join("")}</select></div><p class="article-meta" id="search-status" role="status" aria-live="polite"></p>` : ""}<div class="items">${items || '<p class="empty">Novos trabalhos serÃ£o apresentados aqui.</p>'}</div></section>` : ""}
- ${c.showContact ? `<section class="content-section contact" id="contact"><div><h2>${e(c.contactLabel)}</h2><p>${c.contactUrl ? "Toda boa colaboraÃ§Ã£o comeÃ§a com uma conversa." : c.demo ? "Adicione seu link de contato no editor para receber mensagens." : "Novas possibilidades comeÃ§am por aqui."}</p></div>${contact}</section>` : ""}</main>
- <section id="article-view" class="article-view" hidden aria-label="Leitura"><button class="read-button" id="back-to-work">â† Voltar</button><p class="article-meta"></p><h1 tabindex="-1"></h1><p class="article-body"></p><a class="action external-link" target="_blank" rel="noopener noreferrer">Visitar link â†—</a></section>
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${e(c.description)}"><meta name="theme-color" content="${t.bg}"><title>${e(c.name)} ê¢â¬â ${e(c.title.replace(/\n/g, " "))}</title><style>${fonts}\n:root{--bg:${t.bg};--ink:${t.ink};--accent:${t.accent};--soft:${t.soft};--display:'${c.typography === "sans" ? "Manrope" : "DM Serif Display"}';--weight:${c.typography === "sans" ? 700 : 400}}${css}</style></head><body class="${c.template} ${c.motion === "none" ? "no-motion" : ""}">
+ <a class="sr-only" href="#site-main">Pular para o conteêÂºdo</a>
+ <header class="site-nav"><a class="brand" href="#top">${e(c.name)}</a><nav class="nav-links" aria-label="NavegaêÂ§êÂ£o principal">${c.showAbout ? section("about", "Sobre") : ""}${c.showWork ? section("work", c.template === "journal" ? "Textos" : "Projetos") : ""}${c.showContact ? section("contact", "Contato") : ""}</nav></header>
+ ${c.demo ? '<p class="demo-note">ConteêÂºdo de exemplo êÂ· personalize com suas informaêÂ§êÂµes antes de publicar.</p>' : ""}
+ <main id="site-main" tabindex="-1"><section class="hero" id="top"><div class="hero-copy"><h1>${e(c.title)}</h1><p>${e(c.description)}</p>${contact || (c.showWork ? `<a class="action" href="#work">${c.template === "journal" ? "Explorar as notas" : "Explorar o trabalho"} <span aria-hidden="true">ê¢â Ë</span></a>` : "")}</div><div class="hero-art"><div id="scene" class="scene-host" aria-hidden="true"><div class="fallback-art"></div></div>${c.image ? `<img class="portrait" src="${e(c.image)}" alt="${e(c.imageAlt || c.name)}" width="500" height="650">` : ""}</div><span class="scroll-note">${c.motion === "none" ? "Explore no seu ritmo" : "Role para descobrir outra perspectiva"} ê¢â â</span></section>
+ ${c.showAbout ? `<section class="content-section about" id="about"><h2>${c.template === "agency" ? "Um estêÂºdio.\nMuitas perspectivas." : c.template === "journal" ? "Por trêÂ¡s das palavras" : "Prazer, " + e(c.name) + "."}</h2><p>${e(c.about)}</p></section>` : ""}
+ ${c.showWork ? `<section class="content-section" id="work"><div class="section-head"><h2>${workTitle}</h2><span>${c.items.length} ${c.template === "journal" ? "textos" : "projetos"}</span></div>${c.template === "journal" ? `<div class="search-row"><label class="sr-only" for="article-search">Buscar textos</label><input id="article-search" type="search" placeholder="Buscar uma ideia..."><label class="sr-only" for="category-filter">Categoria</label><select id="category-filter"><option value="">Todas as categorias</option>${categories.map((x) => `<option value="${e(x)}">${e(x)}</option>`).join("")}</select></div><p class="article-meta" id="search-status" role="status" aria-live="polite"></p>` : ""}<div class="items">${items || '<p class="empty">Novos trabalhos serêÂ£o apresentados aqui.</p>'}</div></section>` : ""}
+ ${c.showContact ? `<section class="content-section contact" id="contact"><div><h2>${e(c.contactLabel)}</h2><p>${c.contactUrl ? "Toda boa colaboraêÂ§êÂ£o comeêÂ§a com uma conversa." : c.demo ? "Adicione seu link de contato no editor para receber mensagens." : "Novas possibilidades comeêÂ§am por aqui."}</p></div>${contact}</section>` : ""}</main>
+ <section id="article-view" class="article-view" hidden aria-label="Leitura"><button class="read-button" id="back-to-work">ê¢â Â Voltar</button><p class="article-meta"></p><h1 tabindex="-1"></h1><p class="article-body"></p><a class="action external-link" target="_blank" rel="noopener noreferrer">Visitar link ê¢â â</a></section>
  <footer class="site-footer"><span>${e(c.name)}</span><a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener noreferrer">Criado com Astra3D</a></footer>
  <script>${script.replace(/<\/script/gi, "<\\/script")}</script></body></html>`;
 }
