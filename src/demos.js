@@ -1,5 +1,5 @@
 ï»¿import { defaultConfig } from "./config.js";
-const start = "https://linnoff88-dev.github.io/
+const start = "https://linnoff88-dev.github.io/arckhe-astra3d/
 export function demoConfig(template) {
   const c = defaultConfig(template);
   c.contactLabel = "Criar um site como este";

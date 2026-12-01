@@ -29,7 +29,7 @@ V2.0 migra os rascunhos para registros IndexedDB, preservando o schema V1 do con
 - https://vite.dev/guide/static-deploy.html — build estático e GitHub Pages.
 - https://threejs.org/docs/ — renderizaçêo e recursos Three.js.
 
-O app usa URLs relativas e roteamento por hash para funcionar na subpasta `/astra3d/`. O workflow publica somente `dist`, nêo arquivos de desenvolvimento. Dependências sêo fixadas por `package-lock.json`.
+O app usa URLs relativas e roteamento por hash para funcionar na subpasta `/arckhe-astra3d/`. O workflow publica somente `dist`, nêo arquivos de desenvolvimento. Dependências sêo fixadas por `package-lock.json`.
 
 
 ## Biblioteca V2.0

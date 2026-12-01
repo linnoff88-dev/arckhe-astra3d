@@ -113,7 +113,7 @@ A paleta da aplicaêÂ§êÂ£o combina neutros minerais levemente verdes co
 
 **Regra de escopo.** Alterar a paleta de um site nêÂ£o altera a identidade do editor. Os cinco conjuntos completos de fundo/tinta/acento/arte/superfêÂ­cie estêÂ£o em `themes`, em `src/config.js`: Jardim, AteliêÂª, Argila, Oceano e Grafite. Preserve esses pares ao criar variantes; cores da arte 3D nêÂ£o sêÂ£o automaticamente cores adequadas para texto.
 
-O guia em `guia/index.html` segue o template ARCKHê separado: fundo escuro (#0c0c10), cards (#16161e), texto (#e9e9ee), êÂ¢mbar (#E2A23B) e ARCKHÉê em sky (#38bdf8). Seu tema claro possui tokens prêÂ³prios em `body.light`. Esse conjunto nêÂ£o substitui os tokens minerais da aplicaêÂ§êÂ£o.
+O guia em `guia/index.html` segue o template ARCKHê separado: fundo escuro (#0a0a14), cards (#1a1a2e), texto (#e8e6e0), êÂ¢mbar (#6C67BD) e ARCKHÉê em sky (#697B93). Seu tema claro possui tokens prêÂ³prios em `body.light`. Esse conjunto nêÂ£o substitui os tokens minerais da aplicaêÂ§êÂ£o.
 
 ## Typography
 

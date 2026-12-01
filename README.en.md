@@ -4,7 +4,7 @@
 
 A visual studio for customizing and exporting websites with original 3D scenes.
 
-**[Open the editor](https://linnoff88-dev.github.io/ Â· **[User guide](https://linnoff88-dev.github.io/ Â· **[Plan for all versions](docs/PLANO-VERSOES.md)**
+**[Open the editor](https://linnoff88-dev.github.io/arckhe-astra3d/ Â· **[User guide](https://linnoff88-dev.github.io/arckhe-astra3d/ Â· **[Plan for all versions](docs/PLANO-VERSOES.md)**
 
 ![Astra3D â€” create your website](capa/capa.png)
 
@@ -18,7 +18,7 @@ A visual studio for customizing and exporting websites with original 3D scenes.
 - Up to five saved versions per project, plus undo/redo during the session.
 - JSON backup of the entire library and import as new copies.
 - Migration of V1 drafts and detection of conflicts between tabs.
-- [ê“rbita demo](https://linnoff88-dev.github.io/ [Forma](https://linnoff88-dev.github.io/ and [Caderno](https://linnoff88-dev.github.io/ complete websites without the editor.
+- [ê“rbita demo](https://linnoff88-dev.github.io/arckhe-astra3d/ [Forma](https://linnoff88-dev.github.io/arckhe-astra3d/ and [Caderno](https://linnoff88-dev.github.io/arckhe-astra3d/ complete websites without the editor.
 - JSON import/export and download of a standalone HTML file, with fonts and scene included.
 - Reduced motion and accessible HTML content even without WebGL.
 

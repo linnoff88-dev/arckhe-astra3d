@@ -44,7 +44,7 @@ import {
 const ProjectRoute = lazy(() => import("./ProjectRoute.jsx"));
 const Projects = lazy(() => import("./Projects.jsx"));
 const Scene = lazy(() => import("./Scene.jsx"));
-const REPO = "https://github.com/linnoff88-dev/astra3d";
+const REPO = "https://github.com/linnoff88-dev/arckhe-astra3d";
 const GUIDE = "./guia/";
 function routeFromHash() {
   const r = location.hash.slice(1);
