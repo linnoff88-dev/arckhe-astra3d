@@ -10,8 +10,8 @@ O projeto nêÂ£o êÂ© afiliado ao autor do vêÂ­deo, êÂ  OpenAI
 
 - CêÂ³digo, geometria de portal, fita e caderno: produzidos neste repositêÂ³rio para Astra3D.
 - Textos iniciais: exemplos originais para demonstrar personalizaêÂ§êÂ£o e leitura; nêÂ£o representam clientes ou resultados reais.
-- `guia/assets/hero.png` e `capa/capa.png`: ilustraêÂ§êÂ£o gerada localmente pelo fluxo ARCKHê, modelo flux2-klein, em 13/09/2026. A capa incorpora marca e têÂ­tulo pelo template ARCKHê. êâ° uma ilustraêÂ§êÂ£o do conceito, nêÂ£o captura do app. NêÂ£o se declara exclusividade sobre saêÂ­da de geraêÂ§êÂ£o.
-- Template do guia: padrêÂ£o projetos-landing-guia ARCKHê.
+- `guia/assets/hero.png` e `capa/capa.png`: ilustraêÂ§êÂ£o gerada localmente pelo fluxo ARCKHÉ, modelo flux2-klein, em 13/09/2026. A capa incorpora marca e têÂ­tulo pelo template ARCKHÉ. êâ° uma ilustraêÂ§êÂ£o do conceito, nêÂ£o captura do app. NêÂ£o se declara exclusividade sobre saêÂ­da de geraêÂ§êÂ£o.
+- Template do guia: padrêÂ£o projetos-landing-guia ARCKHÉ.
 
 ## DependêÂªncias
 

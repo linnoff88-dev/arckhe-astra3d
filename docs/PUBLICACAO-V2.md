@@ -1,6 +1,6 @@
 # PublicaêÂ§êÂ£o V2.0 ê¢â¬â 13/09/2026
 
-A atualizaêÂ§êÂ£o foi enviada aos catêÂ¡logos ARCKHê:
+A atualizaêÂ§êÂ£o foi enviada aos catêÂ¡logos ARCKHÉ:
 
 - Portal: `89aa010`.
 - Buscas: `2f9b96d`.

@@ -99,7 +99,7 @@ components:
 
 **Creative North Star: ê¢â¬ÅBancada de criaêÂ§êÂ£oê¢â¬Â.** DireêÂ§êÂ£o registrada no contrato de `index.html`: branco mineral, tinta verde, acento lima, controles precisos e arte tridimensional em grande escala. A interface usa superfêÂ­cies claras e tipografia contida para dar espaêÂ§o ao trabalho da pessoa.
 
-Este documento descreve a implementaêÂ§êÂ£o V1 e sua extensêÂ£o V2.0 em `src/style.css`, `src/site.css`, `src/config.js`, `src/App.jsx`, `src/Editor.jsx` e `src/Projects.jsx`. Os tokens acima pertencem êÂ  galeria e ao editor; as paletas dos sites e a identidade ARCKHê do guia têÂªm escopos prêÂ³prios.
+Este documento descreve a implementaêÂ§êÂ£o V1 e sua extensêÂ£o V2.0 em `src/style.css`, `src/site.css`, `src/config.js`, `src/App.jsx`, `src/Editor.jsx` e `src/Projects.jsx`. Os tokens acima pertencem êÂ  galeria e ao editor; as paletas dos sites e a identidade ARCKHÉ do guia têÂªm escopos prêÂ³prios.
 
 CaracterêÂ­sticas: composiêÂ§êÂ£o espaêÂ§osa na galeria; controles compactos no editor; hierarquia por contraste, divisêÂ³rias e escala; conteêÂºdo HTML legêÂ­vel com ou sem WebGL. Idioma da interface: portuguêÂªs brasileiro.
 
@@ -113,7 +113,7 @@ A paleta da aplicaêÂ§êÂ£o combina neutros minerais levemente verdes co
 
 **Regra de escopo.** Alterar a paleta de um site nêÂ£o altera a identidade do editor. Os cinco conjuntos completos de fundo/tinta/acento/arte/superfêÂ­cie estêÂ£o em `themes`, em `src/config.js`: Jardim, AteliêÂª, Argila, Oceano e Grafite. Preserve esses pares ao criar variantes; cores da arte 3D nêÂ£o sêÂ£o automaticamente cores adequadas para texto.
 
-O guia em `guia/index.html` segue o template ARCKHê separado: fundo escuro (#0a0a14), cards (#1a1a2e), texto (#e8e6e0), êÂ¢mbar (#6C67BD) e ARCKHÉê em sky (#697B93). Seu tema claro possui tokens prêÂ³prios em `body.light`. Esse conjunto nêÂ£o substitui os tokens minerais da aplicaêÂ§êÂ£o.
+O guia em `guia/index.html` segue o template ARCKHÉ separado: fundo escuro (#0a0a14), cards (#1a1a2e), texto (#e8e6e0), êÂ¢mbar (#6C67BD) e ARCKHÉê em sky (#697B93). Seu tema claro possui tokens prêÂ³prios em `body.light`. Esse conjunto nêÂ£o substitui os tokens minerais da aplicaêÂ§êÂ£o.
 
 ## Typography
 
@@ -170,7 +170,7 @@ Movimento reduzido desliga animaêÂ§êÂµes e transiêÂ§êÂµes da
 - **Do** testar galeria, editor e pêÂ¡gina exportada em largura mêÂ³vel; os breakpoints sêÂ£o distintos.
 - **Do** reutilizar as paletas completas e manter texto editorial em HTML.
 - **Do** distinguir disponibilidade V1/V2.0 dos planos V2.1ê¢â¬âV6 visualmente e no texto.
-- **Don't** aplicar as fontes, glow e cores ARCKHê do guia êÂ  aplicaêÂ§êÂ£o automaticamente.
+- **Don't** aplicar as fontes, glow e cores ARCKHÉ do guia êÂ  aplicaêÂ§êÂ£o automaticamente.
 - **Don't** substituir conteêÂºdo ou controles por canvas, nem tornar animaêÂ§êÂ£o necessêÂ¡ria para ler e navegar.
 - **Don't** apresentar recursos planejados com aparêÂªncia de aêÂ§êÂµes jêÂ¡ disponêÂ­veis.
 

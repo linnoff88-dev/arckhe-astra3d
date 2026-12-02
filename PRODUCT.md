@@ -9,7 +9,7 @@ web
 React, Vite e Three.js. A conversa aceitou a proposta de editor visual com controles êÂ  esquerda e prêÂ©via êÂ  direita, seguido de chat. GitHub Pages êÂ© o destino da primeira versêÂ£o; nenhuma chave de IA êÂ© necessêÂ¡ria nesta versêÂ£o.
 
 ## Users
-Pessoas da comunidade ARCKHê que querem personalizar e publicar um site sem editar a cena 3D. Desenvolvedores podem reutilizar o cêÂ³digo. Prioridade inicial: profissionais, agêÂªncias e autores.
+Pessoas da comunidade ARCKHÉ que querem personalizar e publicar um site sem editar a cena 3D. Desenvolvedores podem reutilizar o cêÂ³digo. Prioridade inicial: profissionais, agêÂªncias e autores.
 
 ## Product Purpose
 Escolher um modelo testado, inserir conteêÂºdo prêÂ³prio, ver a prêÂ©via e exportar um site utilizêÂ¡vel. Interface e futuro chat compartilham uma configuraêÂ§êÂ£o validada e histêÂ³rico de alteraêÂ§êÂµes.

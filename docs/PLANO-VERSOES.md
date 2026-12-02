@@ -16,7 +16,7 @@ Escolher um modelo ê¢â â personalizar ê¢â â visualizar ê�
 
 **Arquitetura:** React/Vite para o editor; Three.js para cenas locais originais; runtime compartilhado entre prêÂ©via e HTML exportado; configuraêÂ§êÂ£o estrita com versêÂ£o de schema, sem execuêÂ§êÂ£o de cêÂ³digo de usuêÂ¡rio. Armazenamento local pode falhar ou ser apagado: exportaêÂ§êÂ£o JSON êÂ© o backup portêÂ¡til.
 
-**CritêÂ©rios de aceite:** personalizar, recarregar e recuperar rascunho; desfazer/refazer; rejeitar JSON invêÂ¡lido e URLs executêÂ¡veis; rolagem reversêÂ­vel; texto disponêÂ­vel sem WebGL; preferêÂªncia de movimento reduzido; exportar e abrir HTML offline; navegaêÂ§êÂ£o, busca e leitura do modelo editorial funcionando; testes em desktop e celular. Publicar app/guia e registrar nos catêÂ¡logos ARCKHê.
+**CritêÂ©rios de aceite:** personalizar, recarregar e recuperar rascunho; desfazer/refazer; rejeitar JSON invêÂ¡lido e URLs executêÂ¡veis; rolagem reversêÂ­vel; texto disponêÂ­vel sem WebGL; preferêÂªncia de movimento reduzido; exportar e abrir HTML offline; navegaêÂ§êÂ£o, busca e leitura do modelo editorial funcionando; testes em desktop e celular. Publicar app/guia e registrar nos catêÂ¡logos ARCKHÉ.
 
 **Fora desta versêÂ£o:** chat/LLM, geraêÂ§êÂ£o de assets, conta, sincronizaêÂ§êÂ£o, checkout real, CMS, hospedagem dos sites de cada visitante e promessas de conversêÂ£o comercial.
 
@@ -84,7 +84,7 @@ Escolher um modelo ê¢â â personalizar ê¢â â visualizar ê�
 - SeguranêÂ§a: validar entradas e URLs, preservar escape contextual e limites de arquivos; chat nunca executa cêÂ³digo recebido.
 - Desempenho: medir em aparelho mêÂ³vel e conexêÂ£o limitados; suspender renderizaêÂ§êÂ£o fora de tela/aba oculta; nunca bloquear leitura pelo 3D.
 - Qualidade: teste automatizado de fluxos crêÂ­ticos, revisêÂ£o visual, manutenêÂ§êÂ£o de dependêÂªncias e documentaêÂ§êÂ£o de limitaêÂ§êÂµes.
-- DistribuiêÂ§êÂ£o: app pêÂºblico, guia ARCKHê, repositêÂ³rio e catêÂ¡logos atualizados apenas com recursos entregues.
+- DistribuiêÂ§êÂ£o: app pêÂºblico, guia ARCKHÉ, repositêÂ³rio e catêÂ¡logos atualizados apenas com recursos entregues.
 
 ## Ordem recomendada
 
