@@ -21,7 +21,7 @@ export class ProjectError extends Error {
 }
 const storageError = () =>
   new ProjectError(
-    "Nêo foi possível acessar o armazenamento. Verifique as permissões e o espaço do navegador. Seus dados nêo foram substituídos.",
+    "Não foi possível acessar o armazenamento. Verifique as permissões e o espaço do navegador. Seus dados não foram substituídos.",
   );
 export function backupRecords(raw) {
   if (
@@ -47,16 +47,16 @@ export function backupRecords(raw) {
       archived: p.archived === true,
       snapshots: p.snapshots.map((s) => {
         if (!s || typeof s !== "object")
-          throw new ProjectError("Versêo salva inválida.", "invalid");
+          throw new ProjectError("Versão salva inválida.", "invalid");
         const snapshot = validateConfig(s.config);
         if (snapshot.template !== config.template)
           throw new ProjectError(
-            "A versêo salva nêo pertence ao mesmo modelo.",
+            "A versão salva não pertence ao mesmo modelo.",
             "invalid",
           );
         return {
           id: uid(),
-          label: titleOf(s.label, "Versêo importada"),
+          label: titleOf(s.label, "Versão importada"),
           createdAt: Number.isFinite(Date.parse(s.createdAt))
             ? new Date(s.createdAt).toISOString()
             : now(),
@@ -166,7 +166,7 @@ export class ProjectStore {
         }
       } catch {
         warnings.push(
-          `O rascunho antigo de ${t.name} nêo pôde ser lido e foi preservado no navegador.`,
+          `O rascunho antigo de ${t.name} não pôde ser lido e foi preservado no navegador.`,
         );
       }
     }
@@ -196,7 +196,7 @@ export class ProjectStore {
     );
     if (!p)
       throw new ProjectError(
-        "Projeto nêo encontrado neste navegador. Abra Meus projetos ou importe um backup.",
+        "Projeto não encontrado neste navegador. Abra Meus projetos ou importe um backup.",
         "missing",
       );
     return p;
@@ -232,7 +232,7 @@ export class ProjectStore {
           {
             portfolio: "Meu portfólio",
             agency: "Minha agência",
-            journal: "Minha publicaçêo",
+            journal: "Minha publicação",
           }[template] || "Meu site",
         );
   }
@@ -241,10 +241,10 @@ export class ProjectStore {
     return this.transact(["projects"], "readwrite", async (tx) => {
       const store = tx.objectStore("projects");
       const p = await req(store.get(id));
-      if (!p) throw new ProjectError("Projeto nêo encontrado.", "missing");
+      if (!p) throw new ProjectError("Projeto não encontrado.", "missing");
       if (p.revision !== revision)
         throw new ProjectError(
-          "Este projeto mudou em outra aba. Salve uma cópia das suas alterações ou reabra a versêo atual em Meus projetos.",
+          "Este projeto mudou em outra aba. Salve uma cópia das suas alterações ou reabra a versão atual em Meus projetos.",
           "conflict",
         );
       const next = fn(p);
@@ -284,7 +284,7 @@ export class ProjectStore {
       snapshots: [
         {
           id: uid(),
-          label: titleOf(label, "Versêo salva"),
+          label: titleOf(label, "Versão salva"),
           createdAt: now(),
           config: structuredClone(p.config),
         },
@@ -295,14 +295,14 @@ export class ProjectStore {
   restore(id, snapshotId, revision) {
     return this.mutate(id, revision, (p) => {
       const s = p.snapshots.find((s) => s.id === snapshotId);
-      if (!s) throw new ProjectError("Versêo nêo encontrada.", "missing");
+      if (!s) throw new ProjectError("Versão não encontrada.", "missing");
       return {
         ...p,
         config: structuredClone(s.config),
         snapshots: [
           {
             id: uid(),
-            label: "Antes da restauraçêo",
+            label: "Antes da restauração",
             createdAt: now(),
             config: structuredClone(p.config),
           },

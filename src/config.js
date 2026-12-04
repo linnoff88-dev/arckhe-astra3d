@@ -4,7 +4,7 @@ export const templates = [
     name: "Órbita",
     kind: "Portfólio",
     description: "Uma nova perspectiva sobre o seu trabalho.",
-    detail: "Portal tridimensional, apresentaçêo e projetos.",
+    detail: "Portal tridimensional, apresentação e projetos.",
     color: "#dae5ce",
     version: "V1",
   },
@@ -20,7 +20,7 @@ export const templates = [
   {
     id: "journal",
     name: "Caderno",
-    kind: "Publicaçêo",
+    kind: "Publicação",
     description: "Um lugar para suas ideias encontrarem leitores.",
     detail: "Livro 3D, busca e artigos com leitura expandida.",
     color: "#eadbc8",
@@ -74,7 +74,7 @@ export const versions = [
     number: "V1",
     title: "Estúdio visual",
     status: "Disponível",
-    text: "Três modelos, prévia, ediçêo local e exportaçêo do seu site.",
+    text: "Três modelos, prévia, edição local e exportação do seu site.",
     items: [
       "Órbita, Forma e Caderno",
       "Conteúdo, imagem, aparência e seções",
@@ -89,7 +89,7 @@ export const versions = [
     items: [
       "Criar, renomear, duplicar, arquivar e buscar projetos",
       "Backup da biblioteca e cinco versões salvas por projeto",
-      "Migraçêo V1 e proteçêo contra conflitos entre abas",
+      "Migração V1 e proteção contra conflitos entre abas",
     ],
   },
   {
@@ -98,14 +98,14 @@ export const versions = [
     status: "Planejado",
     text: "Próximas entregas da V2, antes do chat.",
     items: [
-      "Novos blocos e ordenaçêo de seções",
-      "Biblioteca de imagens e exportaçêo ZIP",
+      "Novos blocos e ordenação de seções",
+      "Biblioteca de imagens e exportação ZIP",
       "Rotas de artigos, metadados e sitemap",
     ],
   },
   {
     number: "V3",
-    title: "Criaçêo por conversa",
+    title: "Criação por conversa",
     status: "Planejado",
     text: "Um chat que propõe ajustes no mesmo projeto do editor.",
     items: [
@@ -140,7 +140,7 @@ export const versions = [
     number: "V6",
     title: "Publicar em equipe",
     status: "Planejado",
-    text: "Projetos compartilhados, domínios e publicaçêo integrada.",
+    text: "Projetos compartilhados, domínios e publicação integrada.",
     items: [
       "Contas e permissões",
       "Histórico remoto e rollback",
@@ -162,19 +162,19 @@ const copy = {
         title: "Identidade em movimento",
         category: "Design",
         description: "Uma nova forma de apresentar uma ideia.",
-        body: "Descreva o contexto do projeto, sua participaçêo e as decisões que fizeram a diferença. Substitua este texto por informações reais.",
+        body: "Descreva o contexto do projeto, sua participação e as decisões que fizeram a diferença. Substitua este texto por informações reais.",
       },
       {
         title: "Conexões que importam",
         category: "Experiência",
-        description: "Pessoas no centro de cada decisêo.",
-        body: "Conte como você entendeu o problema e desenvolveu a soluçêo. Use este espaço para mostrar seu processo.",
+        description: "Pessoas no centro de cada decisão.",
+        body: "Conte como você entendeu o problema e desenvolveu a solução. Use este espaço para mostrar seu processo.",
       },
       {
         title: "Do conceito à prática",
         category: "Estratégia",
         description: "Um caminho claro entre pensar e fazer.",
-        body: "Apresente o trabalho com suas próprias palavras. Evite resultados nêo comprovados e adicione um link para o projeto.",
+        body: "Apresente o trabalho com suas próprias palavras. Evite resultados não comprovados e adicione um link para o projeto.",
       },
     ],
   },
@@ -184,7 +184,7 @@ const copy = {
     description:
       "Estratégia, identidade e experiências digitais. Um estúdio para marcas que têm algo a dizer.",
     about:
-      "Somos um estúdio independente. Acreditamos em boas perguntas, colaboraçêo e ideias construídas com intençêo. Apresente aqui a sua equipe e os seus serviços.",
+      "Somos um estúdio independente. Acreditamos em boas perguntas, colaboração e ideias construídas com intenção. Apresente aqui a sua equipe e os seus serviços.",
     contactLabel: "Começar um projeto",
     items: [
       {
@@ -197,13 +197,13 @@ const copy = {
         title: "Uma presença digital",
         category: "Digital",
         description: "Uma experiência desenhada para pessoas.",
-        body: "Desafio, processo e entrega. Descreva aqui um projeto real do seu estúdio. Nêo publique nomes de clientes ou resultados fictícios.",
+        body: "Desafio, processo e entrega. Descreva aqui um projeto real do seu estúdio. Não publique nomes de clientes ou resultados fictícios.",
       },
       {
-        title: "Movimento com intençêo",
-        category: "Direçêo de arte",
-        description: "Expressêo em cada detalhe.",
-        body: "Use este espaço para explicar o conceito, as referências e a execuçêo. Conteúdo de demonstraçêo.",
+        title: "Movimento com intenção",
+        category: "Direção de arte",
+        description: "Expressão em cada detalhe.",
+        body: "Use este espaço para explicar o conceito, as referências e a execução. Conteúdo de demonstração.",
       },
     ],
   },
@@ -211,9 +211,9 @@ const copy = {
     name: "Seu caderno",
     title: "Ideias merecem\num lugar no mundo.",
     description:
-      "Notas sobre criatividade, tecnologia e as pequenas descobertas do caminho. Uma publicaçêo independente.",
+      "Notas sobre criatividade, tecnologia e as pequenas descobertas do caminho. Uma publicação independente.",
     about:
-      "Escrevo para organizar pensamentos e encontrar novas perguntas. Conte aos leitores quem você é e o que podem encontrar nesta publicaçêo.",
+      "Escrevo para organizar pensamentos e encontrar novas perguntas. Conte aos leitores quem você é e o que podem encontrar nesta publicação.",
     contactLabel: "Conhecer a newsletter",
     items: [
       {
@@ -221,19 +221,19 @@ const copy = {
         category: "Criatividade",
         description:
           "Por que deixar uma pergunta descansar pode abrir novos caminhos.",
-        body: "Artigo de exemplo.\n\nNem toda ideia precisa nascer pronta. Às vezes, o primeiro passo é fazer uma pergunta melhor e reservar um pouco de espaço para explorá-la.\n\nNo cotidiano, podemos registrar observações sem exigir uma conclusêo imediata. Um caderno reúne fragmentos que, com o tempo, começam a conversar.\n\nExperimente escolher uma observaçêo do seu dia e escrever sobre ela por alguns minutos. Este texto demonstra a leitura do modelo; substitua por um artigo seu.",
+        body: "Artigo de exemplo.\n\nNem toda ideia precisa nascer pronta. Às vezes, o primeiro passo é fazer uma pergunta melhor e reservar um pouco de espaço para explorá-la.\n\nNo cotidiano, podemos registrar observações sem exigir uma conclusão imediata. Um caderno reúne fragmentos que, com o tempo, começam a conversar.\n\nExperimente escolher uma observação do seu dia e escrever sobre ela por alguns minutos. Este texto demonstra a leitura do modelo; substitua por um artigo seu.",
       },
       {
-        title: "Ferramentas e intençêo",
+        title: "Ferramentas e intenção",
         category: "Tecnologia",
         description: "Escolher o que ajuda, entender o que importa.",
-        body: "Artigo de exemplo.\n\nUma ferramenta pode encurtar o caminho entre imaginar e experimentar. Mas a direçêo continua dependendo das perguntas que fazemos.\n\nAntes de adotar um novo recurso, descreva a tarefa que você quer realizar. Teste com um exemplo pequeno e observe o resultado.\n\nEste é um conteúdo demonstrativo. Publique sua própria experiência aqui.",
+        body: "Artigo de exemplo.\n\nUma ferramenta pode encurtar o caminho entre imaginar e experimentar. Mas a direção continua dependendo das perguntas que fazemos.\n\nAntes de adotar um novo recurso, descreva a tarefa que você quer realizar. Teste com um exemplo pequeno e observe o resultado.\n\nEste é um conteúdo demonstrativo. Publique sua própria experiência aqui.",
       },
       {
         title: "Aprender a observar",
         category: "Processo",
-        description: "Pequenos registros de um trabalho em construçêo.",
-        body: "Artigo de exemplo.\n\nObservar é dedicar atençêo ao que normalmente passa rápido. Uma conversa, uma forma ou uma escolha podem virar matéria para um novo projeto.\n\nGuarde referências com uma frase explicando por que chamaram a sua atençêo. Quando voltar a elas, você terá mais do que uma coleçêo de imagens.\n\nSubstitua este exemplo pelas suas próprias notas.",
+        description: "Pequenos registros de um trabalho em construção.",
+        body: "Artigo de exemplo.\n\nObservar é dedicar atenção ao que normalmente passa rápido. Uma conversa, uma forma ou uma escolha podem virar matéria para um novo projeto.\n\nGuarde referências com uma frase explicando por que chamaram a sua atenção. Quando voltar a elas, você terá mais do que uma coleção de imagens.\n\nSubstitua este exemplo pelas suas próprias notas.",
       },
     ],
   },
@@ -285,10 +285,10 @@ export function validateConfig(raw) {
     throw new Error("O arquivo precisa conter um projeto Astra3D.");
   if (raw.schemaVersion !== 1)
     throw new Error(
-      "Versêo de projeto incompatível. Use um JSON exportado pelo Astra3D V1.",
+      "Versão de projeto incompatível. Use um JSON exportado pelo Astra3D V1.",
     );
   if (!templates.some((t) => t.id === raw.template))
-    throw new Error("Modelo nêo reconhecido.");
+    throw new Error("Modelo não reconhecido.");
   if (!Array.isArray(raw.items) || raw.items.length > 6)
     throw new Error("O projeto deve conter uma lista de até 6 itens.");
   const d = defaultConfig(raw.template);

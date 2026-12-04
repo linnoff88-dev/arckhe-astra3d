@@ -4,7 +4,7 @@ import { defaultConfig } from "../../src/config.js";
 const saved = (page) =>
   expect(page.locator(".save-state")).toHaveText("Salvo neste navegador");
 
-test("demonstrações abrem sem editor; leitor e criaçêo a partir do exemplo funcionam", async ({
+test("demonstrações abrem sem editor; leitor e criação a partir do exemplo funcionam", async ({
   page,
 }) => {
   for (const template of ["portfolio", "agency", "journal"]) {
@@ -82,16 +82,16 @@ test("arquivar, buscar, filtrar e restaurar na biblioteca móvel", async ({
     ),
   ).toBe(true);
 });
-test("salvar versêo, reabrir editor e restaurar preserva a revisêo anterior", async ({
+test("salvar versão, reabrir editor e restaurar preserva a revisão anterior", async ({
   page,
 }) => {
   await page.goto("/#novo/portfolio");
   await page.getByLabel("Seu nome", { exact: true }).fill("Antes da mudança");
   await saved(page);
   await page.locator(".saved-versions summary").click();
-  await page.getByLabel("Nome da versêo (opcional)").fill("Antes das cores");
+  await page.getByLabel("Nome da versão (opcional)").fill("Antes das cores");
   await page
-    .getByRole("button", { name: "Salvar versêo", exact: true })
+    .getByRole("button", { name: "Salvar versão", exact: true })
     .click();
   await expect(page.locator(".saved-versions")).toContainText(
     "Antes das cores",
@@ -102,18 +102,18 @@ test("salvar versêo, reabrir editor e restaurar preserva a revisêo anterior", 
   await page.locator(".saved-versions summary").click();
   await page
     .getByRole("button", {
-      name: "Restaurar versêo Antes das cores",
+      name: "Restaurar versão Antes das cores",
       exact: true,
     })
     .click();
   await page
-    .getByRole("button", { name: "Restaurar versêo", exact: true })
+    .getByRole("button", { name: "Restaurar versão", exact: true })
     .click();
   await expect(page.getByLabel("Seu nome", { exact: true })).toHaveValue(
     "Antes da mudança",
   );
   await expect(page.locator(".saved-versions")).toContainText(
-    "Antes da restauraçêo",
+    "Antes da restauração",
   );
   await saved(page);
 });
@@ -154,7 +154,7 @@ test("migra rascunho V1 uma única vez na primeira visita", async ({ page }) => 
     "Rascunho antigo",
   );
 });
-test("conflito entre abas nêo sobrescreve e permite salvar cópia", async ({
+test("conflito entre abas não sobrescreve e permite salvar cópia", async ({
   page,
   context,
 }) => {

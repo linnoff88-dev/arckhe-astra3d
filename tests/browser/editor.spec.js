@@ -43,7 +43,7 @@ test("JSON é portátil, importa outro modelo e rejeita conteúdo inválido", as
       buffer: Buffer.from("{bad"),
     });
   await expect(
-    page.getByRole("status").filter({ hasText: "Nêo foi possível ler o JSON" }),
+    page.getByRole("status").filter({ hasText: "Não foi possível ler o JSON" }),
   ).toBeVisible();
   const c = { ...defaultConfig("agency"), name: "Estúdio importado" };
   await page
@@ -64,7 +64,7 @@ test("JSON é portátil, importa outro modelo e rejeita conteúdo inválido", as
   const json = JSON.parse(await readFile(await dl.path(), "utf8"));
   expect(json.name).toBe("Estúdio importado");
 });
-test("HTML exportado abre offline e texto malicioso nêo executa", async ({
+test("HTML exportado abre offline e texto malicioso não executa", async ({
   page,
   context,
 }, testInfo) => {
@@ -111,12 +111,12 @@ test("Caderno: busca e categoria combinam, leitura abre e volta", async ({
   await frame.getByLabel("Categoria", { exact: true }).selectOption("");
   await frame.getByRole("button", { name: "Ler texto" }).first().click();
   await expect(frame.locator("#article-view h1")).toHaveText(
-    "Ferramentas e intençêo",
+    "Ferramentas e intenção",
   );
   await frame.getByRole("button", { name: "Voltar" }).click();
   await expect(frame.locator("#work")).toBeVisible();
 });
-test("seções e imagem participam da exportaçêo; reset pode ser desfeito", async ({
+test("seções e imagem participam da exportação; reset pode ser desfeito", async ({
   page,
 }) => {
   await page.goto("/#editor/portfolio");
