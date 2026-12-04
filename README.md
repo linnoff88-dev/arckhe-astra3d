@@ -18,7 +18,7 @@ Um estúdio visual para personalizar e exportar sites com cenas 3D originais.
 - Até cinco versões salvas por projeto, além de desfazer/refazer durante a sessão.
 - Backup JSON de toda a biblioteca e importação como novas cópias.
 - Migração dos rascunhos V1 e detecção de conflito entre abas.
-- [Demonstração Órbita](https://linnoff88-dev.github.io/arckhe-astra3d/demos/portfolio/), [Forma](https://linnoff88-dev.github.io/arckhe-astra3d/demos/agency/) e [Caderno](https://linnoff88-dev.github.io/arckhe-astra3d/demos/journal/): sites completos sem o editor.
+- [Demonstração Órbita](https://linnoff88-dev.github.io/arckhe-astra3d/), [Forma](https://linnoff88-dev.github.io/arckhe-astra3d/) e [Caderno](https://linnoff88-dev.github.io/arckhe-astra3d/): sites completos sem o editor.
 - Importação/exportação JSON e download de um HTML independente, com fontes e cena incluídas.
 - Movimento reduzido e conteúdo HTML acessível mesmo sem WebGL.
 
