@@ -4,7 +4,7 @@
 
 Um estúdio visual para personalizar e exportar sites com cenas 3D originais.
 
-**[Abrir o editor](https://linnoff88-dev.github.io/arckhe-astra3d/)** · **[Guia de uso](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)** · **[Plano de todas as versões](docs/PLANO-VERSOES.md)**
+**[Abrir o editor](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)** · **[Guia de uso](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)** · **[Plano de todas as versões](docs/PLANO-VERSOES.md)**
 
 ![Astra3D — crie seu site](capa/capa.png)
 
@@ -18,7 +18,7 @@ Um estúdio visual para personalizar e exportar sites com cenas 3D originais.
 - Até cinco versões salvas por projeto, além de desfazer/refazer durante a sessão.
 - Backup JSON de toda a biblioteca e importação como novas cópias.
 - Migração dos rascunhos V1 e detecção de conflito entre abas.
-- [Demonstração Órbita](https://linnoff88-dev.github.io/arckhe-astra3d/), [Forma](https://linnoff88-dev.github.io/arckhe-astra3d/) e [Caderno](https://linnoff88-dev.github.io/arckhe-astra3d/): sites completos sem o editor.
+- [Demonstração Órbita](https://linnoff88-dev.github.io/arckhe-astra3d/guia/), [Forma](https://linnoff88-dev.github.io/arckhe-astra3d/guia/) e [Caderno](https://linnoff88-dev.github.io/arckhe-astra3d/guia/): sites completos sem o editor.
 - Importação/exportação JSON e download de um HTML independente, com fontes e cena incluídas.
 - Movimento reduzido e conteúdo HTML acessível mesmo sem WebGL.
 
